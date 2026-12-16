@@ -1,0 +1,250 @@
+{
+  "schema_version": "phase0_curve_verification_v2",
+  "rng_seed": 20261215,
+  "runtime_checks_executed": 352346,
+  "runtime_checks_failed": 0,
+  "all_passed": true,
+  "curves": {
+    "nist_p384": {
+      "curve": "NIST P-384 (secp384r1)",
+      "p_bits": 384,
+      "n_bits": 384,
+      "p_hex": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000ffffffff",
+      "n_hex": "0xffffffffffffffffffffffffffffffffffffffffffffffffc7634d81f4372ddf581a0db248b0a77aecec196accc52973",
+      "primality": {
+        "p": {
+          "probable_prime_mr50": true,
+          "formal_certificate": "pending_ecpp_phase3"
+        },
+        "n": {
+          "probable_prime_mr50": true,
+          "formal_certificate": "pending_ecpp_phase3"
+        },
+        "twist_order": {
+          "bits": 385,
+          "probable_prime_mr50": true,
+          "formal_certificate": "pending_ecpp_phase3"
+        }
+      },
+      "generator_on_curve": true,
+      "nG_is_infinity": true,
+      "j_invariant_special": false,
+      "automorphism_group": "Z/2",
+      "montgomery_congruence": "-p_384^{-1} == 1 + 2^32 + 2^64 (mod 2^128)",
+      "montgomery_congruence_hex": "0x00000000000000010000000100000001",
+      "reducer_128_128_128": {
+        "output_representation": "sloppy [0, 2^384) mod p_384; canonical [0, p_384) via 1-pass branchless csub_p",
+        "total_tests": 10018,
+        "random_tests": 10000,
+        "adversarial_tests": 18,
+        "borrow_violations": 0,
+        "low_zero_violations": 0,
+        "fold_overflows": 0,
+        "top_carry_histogram": {
+          "0": 7491,
+          "1": 2527
+        },
+        "sloppy_noncanonical_count": 5,
+        "t_eq_p_maps_to_sloppy_p_then_canonical_0": true,
+        "canonical_bit_exact_after_csub_p": true,
+        "max_sloppy_output_lt_2_384": true
+      },
+      "fermat_chain": {
+        "squarings": 383,
+        "multiplications": 14,
+        "exponent_exact": true,
+        "random_inversions_tested": 100,
+        "edge_cases_zero_and_p_tested": true
+      }
+    },
+    "ed448_goldilocks": {
+      "curve": "Ed448 Goldilocks (RFC 7748 / RFC 8032)",
+      "p_bits": 448,
+      "l_bits": 446,
+      "cofactor": 4,
+      "primality": {
+        "p": {
+          "proved_prime": true,
+          "method": "deterministic_bls_n_plus_1",
+          "lucas_P": 3,
+          "lucas_Q": -1,
+          "lucas_D": 13,
+          "f1_factors": [
+            [
+              2,
+              224
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "f1_bits": 226
+        },
+        "l": {
+          "probable_prime_mr50": true,
+          "formal_certificate": "pending_ecpp_phase3"
+        },
+        "twist_prime_factor": {
+          "cofactor": 4,
+          "bits": 447,
+          "probable_prime_mr50": true,
+          "formal_certificate": "pending_ecpp_phase3"
+        }
+      },
+      "basepoint_on_curve": true,
+      "lB_is_identity": true,
+      "j_invariant_special": false,
+      "automorphism_group": "Z/2",
+      "montgomery_congruence": "-p_448^{-1} == 1 (mod 2^224)",
+      "reducer_224_224": {
+        "output_representation": "sloppy [0, 2^448) mod p_448; canonical [0, p_448) via 1-pass branchless csub_p",
+        "total_tests": 10016,
+        "random_tests": 10000,
+        "adversarial_tests": 16,
+        "borrow_violations": 0,
+        "fold_overflows": 0,
+        "top_carry_histogram": {
+          "0": 7516,
+          "1": 2500
+        },
+        "sloppy_noncanonical_count": 5,
+        "t_eq_p_maps_to_sloppy_p_then_canonical_0": true,
+        "canonical_bit_exact_after_csub_p": true
+      },
+      "golden_ratio_karatsuba": {
+        "output_representation": "sloppy [0, 2^448) mod p_448; canonical [0, p_448) via 1-pass branchless csub_p",
+        "total_tests": 10011,
+        "random_tests": 10000,
+        "adversarial_tests": 11,
+        "sloppy_noncanonical_count": 4,
+        "canonical_bit_exact_after_csub_p": true
+      },
+      "birational_map_ed448_to_sw": {
+        "requires_sqrt": false,
+        "random_subgroup_homomorphism_tests": 100,
+        "inverse_roundtrip_verified": true,
+        "a_mont_hex": "0x4d30682d2bcba656ce12c94e03b1c34aa26c072ddd8b96689f330038b669e1293a4fa0353db79b12904a69686ce487257b22132735d4a304",
+        "b_mont_hex": "0x4d30682d2bcba656ce12c94e03b1c34aa26c072ddd8b96689f330038b669e1293a4fa0353db79b12904a69686ce487257b22132735d4a306"
+      },
+      "fermat_chain": {
+        "squarings": 447,
+        "multiplications": 13,
+        "exponent_exact": true,
+        "random_inversions_tested": 100,
+        "edge_cases_zero_and_p_tested": true
+      }
+    },
+    "bls12_381_g1": {
+      "curve": "BLS12-381 G1",
+      "p_bits": 381,
+      "r_bits": 255,
+      "r_log2": 254.857089,
+      "cofactor_h1_hex": "0x396c8c005555e1568c00aaab0000aaab",
+      "primality": {
+        "p": {
+          "probable_prime_mr50": true,
+          "formal_certificate": "pending_ecpp_phase3"
+        },
+        "r": {
+          "proved_prime": true,
+          "method": "deterministic_pratt_n_minus_1",
+          "witness_a": 7,
+          "n_minus_1_factors": [
+            [
+              2,
+              32
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              10177,
+              1
+            ],
+            [
+              125527,
+              1
+            ],
+            [
+              859267,
+              1
+            ],
+            [
+              906349,
+              2
+            ],
+            [
+              2508409,
+              1
+            ],
+            [
+              2529403,
+              1
+            ],
+            [
+              52437899,
+              1
+            ],
+            [
+              254760293,
+              2
+            ]
+          ],
+          "recursive_subcertificates": {
+            "254760293": {
+              "proved_prime": true,
+              "method": "deterministic_pratt_n_minus_1",
+              "witness_a": 2,
+              "n_minus_1_factors": [
+                [
+                  2,
+                  2
+                ],
+                [
+                  63690073,
+                  1
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "generator_on_curve": true,
+      "rG1_is_infinity": true,
+      "j_invariant": 0,
+      "automorphism_group": "Z/6",
+      "glv_endomorphism": {
+        "beta_hex": "0x1a0111ea397fe699ec02408663d4de85aa0d857d89759ad4897d29650fb85f9b409427eb4f49fffd8bfd00000000aaac",
+        "lambda_hex": "0x00000000000000000000000000000000ac45a4010001a40200000000ffffffff",
+        "random_g1_points_tested": 100,
+        "trace_zero_verified": true
+      },
+      "montgomery_cios_12x32": {
+        "output_representation": "canonical [0, p_381) via 1-pass branchless csub_p",
+        "n0_hex": "0xfffcfffd",
+        "total_tests": 10008,
+        "random_tests": 10000,
+        "adversarial_tests": 8,
+        "canonical_bit_exact": true
+      },
+      "fermat_sliding_window_w5": {
+        "window_bits": 5,
+        "table_odd_entries": 16,
+        "table_bytes_fe384": 768,
+        "squarings": 378,
+        "multiplications": 82,
+        "random_inversions_tested": 100
+      }
+    }
+  }
+}

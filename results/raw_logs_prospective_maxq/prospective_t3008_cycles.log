@@ -1,0 +1,30 @@
+GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition (sm_120, 188 SMs, L2=128.0 MiB, 95.01 GiB) | CUDA rt=13000 drv=13030 | NVML=ACTIVE
+
+=== Direct Empirical Z/2 vs Z/6 Cycle-Law K-Sweep (cycle_seed=0, min_steps=3008) ===
+  nist_p384  Z/2 K=   64 seed=0 | ops= 3474456576 (5.23s) | len2=0 len3=0 len4=214019 (exp_inf=212064.00, exp_fK=215377.50, p=0.0034) | len>4= 7089 | ovf=0
+  nist_p384  Z/2 K=  128 seed=0 | ops= 3474456576 (2.44s) | len2=0 len3=0 len4= 53076 (exp_inf=53016.00, exp_fK=53430.19, p=0.1257) | len>4=  897 | ovf=0
+  nist_p384  Z/2 K=  256 seed=0 | ops= 3474456576 (1.78s) | len2=0 len3=0 len4= 13272 (exp_inf=13254.00, exp_fK=13305.77, p=0.7740) | len>4=  114 | ovf=0
+  nist_p384  Z/2 K= 1024 seed=0 | ops= 3474456576 (1.58s) | len2=0 len3=0 len4=   805 (exp_inf=  828.38, exp_fK=  829.18, p=0.4119) | len>4=    0 | ovf=0
+  nist_p384  Z/2 K= 4096 seed=0 | ops= 6505365504 (2.89s) | len2=0 len3=0 len4=    87 (exp_inf=   96.94, exp_fK=   96.96, p=0.3371) | len>4=    0 | ovf=0
+  nist_p384  Z/2 K=16384 seed=0 | ops=12012748800 (5.29s) | len2=0 len3=0 len4=    13 (exp_inf=   11.19, exp_fK=   11.19, p=0.6642) | len>4=    0 | ovf=0
+  bls12_381  Z/6 K=   64 seed=0 | ops= 3474456576 (3.81s) | len2=0 len3=0 len4= 23980 (exp_inf=23562.67, exp_fK=24421.72, p=0.0046) | len>4=  276 | ovf=0
+  bls12_381  Z/6 K=  128 seed=0 | ops= 3474456576 (3.21s) | len2=0 len3=0 len4=  6092 (exp_inf= 5890.67, exp_fK= 5998.05, p=0.2279) | len>4=   33 | ovf=0
+  bls12_381  Z/6 K=  256 seed=0 | ops= 3474456576 (3.14s) | len2=0 len3=0 len4=  1455 (exp_inf= 1472.67, exp_fK= 1486.09, p=0.4284) | len>4=    5 | ovf=0
+  bls12_381  Z/6 K= 1024 seed=0 | ops= 3474456576 (3.12s) | len2=0 len3=0 len4=    93 (exp_inf=   92.04, exp_fK=   92.25, p=0.9655) | len>4=    0 | ovf=0
+  bls12_381  Z/6 K= 4096 seed=0 | ops= 8501329920 (7.50s) | len2=0 len3=0 len4=    20 (exp_inf=   14.08, exp_fK=   14.08, p=0.1599) | len>4=    0 | ovf=0
+  bls12_381  Z/6 K=16384 seed=0 | ops=12012748800 (10.61s) | len2=0 len3=0 len4=     1 (exp_inf=    1.24, exp_fK=    1.24, p=1.0000) | len>4=    0 | ovf=0
+  ed448      Z/2 K=  256 seed=0 | ops= 3474456576 (2.03s) | len2=0 len3=0 len4= 13013 (exp_inf=13254.00, exp_fK=13305.77, p=0.0110) | len>4=  107 | ovf=0
+  ed448      Z/2 K= 1024 seed=0 | ops= 3474456576 (1.88s) | len2=0 len3=0 len4=   821 (exp_inf=  828.38, exp_fK=  829.18, p=0.7937) | len>4=    2 | ovf=0
+  ed448      Z/2 K= 4096 seed=0 | ops= 5026873344 (2.71s) | len2=0 len3=0 len4=    68 (exp_inf=   74.91, exp_fK=   74.92, p=0.4632) | len>4=    0 | ovf=0
+
+=== Direct Empirical Z/2 (P-384) / Z/6 (BLS12-381) 4-Cycle Ratio (Theory = 9.000x) ===
+  K=   64 | Z/2 rate=6.1598e-05 (n=214019) | Z/6 rate=6.9018e-06 (n=23980) | ratio= 8.925x (95% CI [8.807x, 9.045x])
+  K=  128 | Z/2 rate=1.5276e-05 (n= 53076) | Z/6 rate=1.7534e-06 (n= 6092) | ratio= 8.712x (95% CI [8.484x, 8.946x])
+  K=  256 | Z/2 rate=3.8199e-06 (n= 13272) | Z/6 rate=4.1877e-07 (n= 1455) | ratio= 9.122x (95% CI [8.641x, 9.629x])
+  K= 1024 | Z/2 rate=2.3169e-07 (n=   805) | Z/6 rate=2.6767e-08 (n=   93) | ratio= 8.656x (95% CI [6.984x, 10.729x])
+  K= 4096 | Z/2 rate=1.3374e-08 (n=    87) | Z/6 rate=2.3526e-09 (n=   20) | ratio= 5.685x (95% CI [3.496x, 9.243x])
+  K=16384 | Z/2 rate=1.0822e-09 (n=    13) | Z/6 rate=8.3245e-11 (n=    1) | ratio=13.000x (95% CI [1.701x, 99.379x])
+  POOLED  | c_Z2=0.24843 (th 0.25000) | c_Z6=0.02745 (th 0.02778) | Z2/Z6=9.0487x (95% CI [8.9442x, 9.1545x])
+  CHI2    | P-384 (df=6, fK): chi2=13.024 (p=0.0426) | BLS12-381 (df=6, fK): chi2=12.651 (p=0.0489) | total len2=0 len3=0 ovf=0
+
+Saved Z/2 vs Z/6 cycle-law JSON to: /var/tmp/p384_prospective_out/phase3_cycles_prospective_t3008_maxq.json

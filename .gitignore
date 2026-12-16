@@ -1,0 +1,62 @@
+# Build artifacts
+build/
+build-*/
+out/
+dist/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.ptx
+*.cubin
+*.fatbin
+*.sass
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+*.qdrep
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.pdf
+paper/*.synctex.gz
+paper/*.toc
+paper/*.lof
+paper/*.lot
+
+# Local privacy & environment files (NEVER commit)
+.privacy_denylist.local
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+
+# Editor / OS clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

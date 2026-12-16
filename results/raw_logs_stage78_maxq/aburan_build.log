@@ -1,0 +1,154 @@
+make: Entering directory '/var/tmp/p384_stage78_rerun/aburan/rho-blackwell/nist'
+nvcc -O3 -std=c++17 -arch=sm_120 -lineinfo -Xptxas=-v -DNIST_PTX=1 -o bench bench.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi8EEv7rho_ctxIT_Ei' for 'sm_120'
+ptxas info    : Function properties for _Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi8EEv7rho_ctxIT_Ei
+    1744 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 0 barriers, 1744 bytes cumulative stack size
+ptxas info    : Compile time = 60729.852 ms
+ptxas info    : Compiling entry function '_Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi16EEv7rho_ctxIT_Ei' for 'sm_120'
+ptxas info    : Function properties for _Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi16EEv7rho_ctxIT_Ei
+    2576 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 0 barriers, 2576 bytes cumulative stack size
+ptxas info    : Compile time = 57741.184 ms
+ptxas info    : Compiling entry function '_Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi4EEv7rho_ctxIT_Ei' for 'sm_120'
+ptxas info    : Function properties for _Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi4EEv7rho_ctxIT_Ei
+    1136 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 0 barriers, 1136 bytes cumulative stack size
+ptxas info    : Compile time = 58739.465 ms
+ptxas info    : Compiling entry function '_Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi2EEv7rho_ctxIT_Ei' for 'sm_120'
+ptxas info    : Function properties for _Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi2EEv7rho_ctxIT_Ei
+    1088 bytes stack frame, 120 bytes spill stores, 160 bytes spill loads
+ptxas info    : Used 255 registers, used 0 barriers, 1088 bytes cumulative stack size
+ptxas info    : Compile time = 61157.504 ms
+ptxas info    : Compiling entry function '_Z10k_rho_seedI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EEEv7rho_ctxIT_E' for 'sm_120'
+ptxas info    : Function properties for _Z10k_rho_seedI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EEEv7rho_ctxIT_E
+    912 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 158 registers, used 0 barriers, 912 bytes cumulative stack size
+ptxas info    : Compile time = 14782.194 ms
+ptxas info    : Compiling entry function '_Z5k_rhoI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EELi8EEv7rho_ctxIT_Ei' for 'sm_120'
+ptxas info    : Function properties for _Z5k_rhoI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EELi8EEv7rho_ctxIT_Ei
+    928 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 0 barriers, 928 bytes cumulative stack size
+ptxas info    : Compile time = 16585.287 ms
+ptxas info    : Compiling entry function '_Z5k_rhoI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EELi16EEv7rho_ctxIT_Ei' for 'sm_120'
+ptxas info    : Function properties for _Z5k_rhoI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EELi16EEv7rho_ctxIT_Ei
+    1760 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 118 registers, used 0 barriers, 1760 bytes cumulative stack size
+ptxas info    : Compile time = 16482.088 ms
+ptxas info    : Compiling entry function '_Z5k_rhoI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EELi4EEv7rho_ctxIT_Ei' for 'sm_120'
+ptxas info    : Function properties for _Z5k_rhoI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EELi4EEv7rho_ctxIT_Ei
+    768 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 0 barriers, 768 bytes cumulative stack size
+ptxas info    : Compile time = 15974.258 ms
+ptxas info    : Compiling entry function '_Z5k_rhoI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EELi2EEv7rho_ctxIT_Ei' for 'sm_120'
+ptxas info    : Function properties for _Z5k_rhoI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EELi2EEv7rho_ctxIT_Ei
+    688 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 152 registers, used 0 barriers, 688 bytes cumulative stack size
+ptxas info    : Compile time = 15783.739 ms
+ptxas info    : Compiling entry function '_Z10k_rho_seedI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EEEv7rho_ctxIT_E' for 'sm_120'
+ptxas info    : Function properties for _Z10k_rho_seedI7EcCurveI9NistFieldI7P256ModE7AMinus3IS3_EEEv7rho_ctxIT_E
+    608 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 76 registers, used 0 barriers, 608 bytes cumulative stack size
+ptxas info    : Compile time = 2736.860 ms
+ptxas info    : Compiling entry function '_Z6k_maddI12SolinasFieldI10P384SolModEEvP4njacIT_EPKS5_PK4naffIS4_Eii' for 'sm_120'
+ptxas info    : Function properties for _Z6k_maddI12SolinasFieldI10P384SolModEEvP4njacIT_EPKS5_PK4naffIS4_Eii
+    88 bytes stack frame, 88 bytes spill stores, 88 bytes spill loads
+ptxas info    : Used 254 registers, used 0 barriers, 88 bytes cumulative stack size
+ptxas info    : Compile time = 331.457 ms
+ptxas info    : Compiling entry function '_Z5k_dblI12SolinasFieldI10P384SolModEEvP4njacIT_EPKS5_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_dblI12SolinasFieldI10P384SolModEEvP4njacIT_EPKS5_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 252 registers, used 0 barriers
+ptxas info    : Compile time = 282.257 ms
+ptxas info    : Compiling entry function '_Z5k_sqrI12SolinasFieldI10P384SolModEEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_sqrI12SolinasFieldI10P384SolModEEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 0 barriers
+ptxas info    : Compile time = 15.010 ms
+ptxas info    : Compiling entry function '_Z5k_mulI12SolinasFieldI10P384SolModELi2EEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_mulI12SolinasFieldI10P384SolModELi2EEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 124 registers, used 0 barriers
+ptxas info    : Compile time = 36.308 ms
+ptxas info    : Compiling entry function '_Z5k_mulI12SolinasFieldI10P384SolModELi1EEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_mulI12SolinasFieldI10P384SolModELi1EEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 71 registers, used 0 barriers
+ptxas info    : Compile time = 14.896 ms
+ptxas info    : Compiling entry function '_Z6k_maddI9NistFieldI7P384ModEEvP4njacIT_EPKS5_PK4naffIS4_Eii' for 'sm_120'
+ptxas info    : Function properties for _Z6k_maddI9NistFieldI7P384ModEEvP4njacIT_EPKS5_PK4naffIS4_Eii
+    8 bytes stack frame, 4 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 255 registers, used 0 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 513.781 ms
+ptxas info    : Compiling entry function '_Z5k_dblI9NistFieldI7P384ModEEvP4njacIT_EPKS5_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_dblI9NistFieldI7P384ModEEvP4njacIT_EPKS5_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 188 registers, used 0 barriers
+ptxas info    : Compile time = 298.839 ms
+ptxas info    : Compiling entry function '_Z5k_sqrI9NistFieldI7P384ModEEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_sqrI9NistFieldI7P384ModEEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 58 registers, used 0 barriers
+ptxas info    : Compile time = 21.379 ms
+ptxas info    : Compiling entry function '_Z5k_mulI9NistFieldI7P384ModELi2EEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_mulI9NistFieldI7P384ModELi2EEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 114 registers, used 0 barriers
+ptxas info    : Compile time = 52.765 ms
+ptxas info    : Compiling entry function '_Z5k_mulI9NistFieldI7P384ModELi1EEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_mulI9NistFieldI7P384ModELi1EEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 68 registers, used 0 barriers
+ptxas info    : Compile time = 21.461 ms
+ptxas info    : Compiling entry function '_Z6k_maddI12SolinasFieldI10P256SolModEEvP4njacIT_EPKS5_PK4naffIS4_Eii' for 'sm_120'
+ptxas info    : Function properties for _Z6k_maddI12SolinasFieldI10P256SolModEEvP4njacIT_EPKS5_PK4naffIS4_Eii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 180 registers, used 0 barriers
+ptxas info    : Compile time = 149.260 ms
+ptxas info    : Compiling entry function '_Z5k_dblI12SolinasFieldI10P256SolModEEvP4njacIT_EPKS5_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_dblI12SolinasFieldI10P256SolModEEvP4njacIT_EPKS5_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 138 registers, used 0 barriers
+ptxas info    : Compile time = 107.969 ms
+ptxas info    : Compiling entry function '_Z5k_sqrI12SolinasFieldI10P256SolModEEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_sqrI12SolinasFieldI10P256SolModEEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 42 registers, used 0 barriers
+ptxas info    : Compile time = 7.685 ms
+ptxas info    : Compiling entry function '_Z5k_mulI12SolinasFieldI10P256SolModELi2EEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_mulI12SolinasFieldI10P256SolModELi2EEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, used 0 barriers
+ptxas info    : Compile time = 17.647 ms
+ptxas info    : Compiling entry function '_Z5k_mulI12SolinasFieldI10P256SolModELi1EEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_mulI12SolinasFieldI10P256SolModELi1EEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 0 barriers
+ptxas info    : Compile time = 7.881 ms
+ptxas info    : Compiling entry function '_Z6k_maddI9NistFieldI7P256ModEEvP4njacIT_EPKS5_PK4naffIS4_Eii' for 'sm_120'
+ptxas info    : Function properties for _Z6k_maddI9NistFieldI7P256ModEEvP4njacIT_EPKS5_PK4naffIS4_Eii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 190 registers, used 0 barriers
+ptxas info    : Compile time = 167.538 ms
+ptxas info    : Compiling entry function '_Z5k_dblI9NistFieldI7P256ModEEvP4njacIT_EPKS5_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_dblI9NistFieldI7P256ModEEvP4njacIT_EPKS5_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 0 barriers
+ptxas info    : Compile time = 121.788 ms
+ptxas info    : Compiling entry function '_Z5k_sqrI9NistFieldI7P256ModEEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_sqrI9NistFieldI7P256ModEEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 0 barriers
+ptxas info    : Compile time = 24.531 ms
+ptxas info    : Compiling entry function '_Z5k_mulI9NistFieldI7P256ModELi2EEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_mulI9NistFieldI7P256ModELi2EEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 68 registers, used 0 barriers
+ptxas info    : Compile time = 19.957 ms
+ptxas info    : Compiling entry function '_Z5k_mulI9NistFieldI7P256ModELi1EEvPNT_3eltEPKS4_ii' for 'sm_120'
+ptxas info    : Function properties for _Z5k_mulI9NistFieldI7P256ModELi1EEvPNT_3eltEPKS4_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 9.563 ms
+make: Leaving directory '/var/tmp/p384_stage78_rerun/aburan/rho-blackwell/nist'

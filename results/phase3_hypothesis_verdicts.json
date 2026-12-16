@@ -1,0 +1,215 @@
+{
+  "schema_version": "phase3_hypothesis_verdicts_v1",
+  "priority_rule": "PLAN_PAPER3.md Section 2 disjoint priority: (1) Refuted -> (2) Supported -> (3) Inconclusive",
+  "H1": {
+    "final_dual_gpu_verdict": "Refuted",
+    "gpu1_82sm": {
+      "verdict": "Refuted",
+      "sub_verdicts": {
+        "H1a_vs_Solinas": {
+          "verdict": "Refuted",
+          "delta_pct": -15.9036,
+          "S": 0,
+          "p": 0.000488
+        },
+        "H1a_vs_CIOS": {
+          "verdict": "Supported",
+          "delta_pct": 57.8404,
+          "S": 12,
+          "p": 0.000488
+        },
+        "H1b_2T_mul": {
+          "verdict": "Supported",
+          "delta_pct": 17.0868,
+          "S": 11,
+          "p": 0.006348
+        },
+        "H1b_2T_walk": {
+          "verdict": "Inconclusive",
+          "delta_pct": 6.74,
+          "S": 12,
+          "p": 0.000488
+        },
+        "H1b_1T_kar_vs_mont224": {
+          "verdict": "Supported",
+          "mul_delta_pct": 35.0405,
+          "walk_delta_pct": 14.8102,
+          "walk_S": 12
+        }
+      }
+    },
+    "gpu2_188sm": {
+      "verdict": "Refuted",
+      "sub_verdicts": {
+        "H1a_vs_Solinas": {
+          "verdict": "Refuted",
+          "delta_pct": -13.5808,
+          "S": 0,
+          "p": 0.000488
+        },
+        "H1a_vs_CIOS": {
+          "verdict": "Supported",
+          "delta_pct": 67.1135,
+          "S": 12,
+          "p": 0.000488
+        },
+        "H1b_2T_mul": {
+          "verdict": "Supported",
+          "delta_pct": 15.7068,
+          "S": 12,
+          "p": 0.000488
+        },
+        "H1b_2T_walk": {
+          "verdict": "Inconclusive",
+          "delta_pct": 6.6718,
+          "S": 12,
+          "p": 0.000488
+        },
+        "H1b_1T_kar_vs_mont224": {
+          "verdict": "Supported",
+          "mul_delta_pct": 36.0861,
+          "walk_delta_pct": 19.0546,
+          "walk_S": 12
+        }
+      }
+    }
+  },
+  "H2": {
+    "final_dual_gpu_verdict": "Refuted",
+    "gpu1_82sm": {
+      "verdict": "Refuted",
+      "sub_verdicts": {
+        "H2-P384": {
+          "verdict": "Refuted",
+          "static_zero_spill_le128": true,
+          "regs": 110,
+          "stack_bytes": 0,
+          "delta_pct": -25.5645,
+          "S": 0,
+          "p": 0.000488
+        },
+        "H2-Ed448": {
+          "verdict": "Refuted",
+          "static_zero_spill_le128": true,
+          "regs": 127,
+          "stack_bytes": 0,
+          "delta_pct": -15.4598,
+          "S": 0,
+          "p": 0.000488
+        },
+        "H2-BLS381": {
+          "verdict": "Refuted",
+          "static_zero_spill_le128": true,
+          "regs": 115,
+          "stack_bytes": 0,
+          "delta_pct": -26.4424,
+          "S": 0,
+          "p": 0.000488
+        }
+      }
+    },
+    "gpu2_188sm": {
+      "verdict": "Refuted",
+      "sub_verdicts": {
+        "H2-P384": {
+          "verdict": "Refuted",
+          "static_zero_spill_le128": true,
+          "regs": 110,
+          "stack_bytes": 0,
+          "delta_pct": -32.2565,
+          "S": 0,
+          "p": 0.000488
+        },
+        "H2-Ed448": {
+          "verdict": "Refuted",
+          "static_zero_spill_le128": true,
+          "regs": 127,
+          "stack_bytes": 0,
+          "delta_pct": -28.0976,
+          "S": 0,
+          "p": 0.000488
+        },
+        "H2-BLS381": {
+          "verdict": "Refuted",
+          "static_zero_spill_le128": true,
+          "regs": 115,
+          "stack_bytes": 0,
+          "delta_pct": -40.2268,
+          "S": 0,
+          "p": 0.000488
+        }
+      }
+    }
+  },
+  "H3": {
+    "final_dual_gpu_verdict": "Supported",
+    "s_82sm": 5.3632,
+    "s_188sm": 6.2971,
+    "s_min": 5.3632,
+    "r_300w_gits": 2.134718,
+    "thresholds": {
+      "refuted_s_min_lt": 1.5,
+      "supported_s_min_ge": 3.0,
+      "supported_r_300w_ge": 1.37
+    }
+  },
+  "H4": {
+    "final_dual_gpu_verdict": "Inconclusive",
+    "H4a_cycles": {
+      "verdict": "Supported",
+      "gpu1_82sm": {
+        "verdict": "Supported",
+        "pooled_ratio": 9.0656,
+        "ci95": [
+          8.8736,
+          9.2617
+        ],
+        "total_ops": 58492780544
+      },
+      "gpu2_188sm": {
+        "verdict": "Supported",
+        "pooled_ratio": 9.0151,
+        "ci95": [
+          8.8255,
+          9.2088
+        ],
+        "total_ops": 58733101056
+      }
+    },
+    "H4b_l2_residency": {
+      "verdict": "Inconclusive",
+      "champion_l2_hit_pct": {
+        "p384_1t_solinas": 80.41,
+        "ed448_1t_karatsuba": 78.03,
+        "bls381_1t_cios_w4_z6": 81.17
+      },
+      "min_l2_hit_pct": 78.03,
+      "thresholds": {
+        "refuted_lt": 75.0,
+        "supported_ge": 90.0
+      }
+    }
+  },
+  "H5": {
+    "final_dual_gpu_verdict": "Inconclusive",
+    "gpu1_82sm_sub_verdict": "Inconclusive",
+    "gpu2_188sm_sub_verdict": "Supported",
+    "gpu1_82sm_all_cv_lt_2pct": false,
+    "gpu1_82sm_max_cv_pct": 3.9775,
+    "gpu2_188sm_all_cv_lt_2pct": true,
+    "gpu2_188sm_max_cv_pct": 1.2288,
+    "kangaroo_188sm_solved": 165,
+    "kangaroo_188sm_total": 165,
+    "kangaroo_3x55_165_complete": true,
+    "kangaroo_counts_by_group": {
+      "nist_p384_56bit": 50,
+      "nist_p384_64bit": 5,
+      "ed448_56bit": 50,
+      "ed448_64bit": 5,
+      "bls12_381_56bit": 50,
+      "bls12_381_64bit": 5
+    },
+    "zero_dp_overflow_all": true,
+    "zero_uncorrected_ecc_burnin": true
+  }
+}

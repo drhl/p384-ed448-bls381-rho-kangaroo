@@ -1,0 +1,24 @@
+Kangaroo GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition (sm_120, 188 SMs, L2=128.0 MiB)
+
+=== Kangaroo Group: nist_p384_64bit (5 keys, 64-bit, p384_1t_solinas, b512 m6 -> 577536 kangaroos, dp_bits=13) ===
+  [ 1/ 5] SOLVED d=0xcbcd568460560c16 | ops=2.380e+10 | 13.65s (1.743 G it/s) | DPs=2908184 ovf=0
+  [ 2/ 5] SOLVED d=0xbdfc0687c60ced2e | ops=6.505e+09 | 3.73s (1.746 G it/s) | DPs=793929 ovf=0
+  [ 3/ 5] SOLVED d=0xf977bf3f63807242 | ops=1.434e+10 | 8.23s (1.742 G it/s) | DPs=1753870 ovf=0
+  [ 4/ 5] SOLVED d=0x901b23d567d1a49e | ops=1.183e+10 | 6.80s (1.740 G it/s) | DPs=1444744 ovf=0
+  [ 5/ 5] SOLVED d=0xb6143622b33befe9 | ops=5.027e+09 | 2.89s (1.742 G it/s) | DPs=613484 ovf=0
+
+=== Kangaroo Group: ed448_64bit (5 keys, 64-bit, ed448_1t_karatsuba, b256 m8 -> 385024 kangaroos, dp_bits=13) ===
+  [ 1/ 5] SOLVED d=0xd5a9575e58da1caf (native [d]B_Ed==Q_Ed!) | ops=9.068e+09 | 7.42s (1.222 G it/s) | DPs=1108874 ovf=0
+  [ 2/ 5] SOLVED d=0xfd2cb2cd88fcb889 (native [d]B_Ed==Q_Ed!) | ops=2.021e+10 | 16.54s (1.222 G it/s) | DPs=2469223 ovf=0
+  [ 3/ 5] SOLVED d=0x93a95d358cedb7a9 (native [d]B_Ed==Q_Ed!) | ops=5.618e+09 | 4.59s (1.223 G it/s) | DPs=685600 ovf=0
+  [ 4/ 5] SOLVED d=0xa93ffe70472e21a5 (native [d]B_Ed==Q_Ed!) | ops=4.830e+09 | 3.95s (1.223 G it/s) | DPs=588766 ovf=0
+  [ 5/ 5] SOLVED d=0xb7f46ba1aadd17ee (native [d]B_Ed==Q_Ed!) | ops=6.210e+09 | 5.08s (1.224 G it/s) | DPs=758395 ovf=0
+
+=== Kangaroo Group: bls12_381_64bit (5 keys, 64-bit, bls381_1t_cios_w4, b256 m8 -> 385024 kangaroos, dp_bits=13) ===
+  [ 1/ 5] SOLVED d=0x8d01f8474e51139a | ops=7.590e+09 | 11.30s (0.671 G it/s) | DPs=926504 ovf=0
+  [ 2/ 5] SOLVED d=0xee22868b8527c8cc | ops=3.657e+10 | 54.49s (0.671 G it/s) | DPs=4464851 ovf=0
+  [ 3/ 5] SOLVED d=0xd1df6b18344b047c | ops=7.984e+09 | 11.87s (0.673 G it/s) | DPs=976712 ovf=0
+  [ 4/ 5] SOLVED d=0xf2587113fdcc470d | ops=9.857e+09 | 14.65s (0.673 G it/s) | DPs=1205001 ovf=0
+  [ 5/ 5] SOLVED d=0x8d6d05fb384cf483 | ops=8.575e+09 | 12.74s (0.673 G it/s) | DPs=1049229 ovf=0
+
+Saved Kangaroo JSON archive to: /var/tmp/p384_prospective_out/phase3_kangaroo_holdout64_maxq.json

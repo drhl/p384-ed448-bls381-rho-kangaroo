@@ -1,0 +1,3042 @@
+{
+  "schema_version": "phase1_ptxas_sass_audit_v1",
+  "toolchain": "CUDA 13.1 V13.1.115",
+  "architectures": [
+    "sm_86",
+    "sm_89",
+    "sm_120"
+  ],
+  "total_kernels": 34,
+  "total_kernel_arch_pairs": 102,
+  "entries_with_stack_or_spills": 0,
+  "entries_with_ldl_or_stl": 0,
+  "all_zero_spill": true,
+  "kernels": [
+    {
+      "kernel": "k_bench_bls381_1t_cios_mul",
+      "curve": "bls12_381",
+      "op": "mul",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1284,
+            "imad_mul": 602,
+            "imad_iadd": 2,
+            "imad_mov": 15,
+            "imad_all": 619,
+            "iadd": 581,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 12,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1284,
+            "imad_mul": 602,
+            "imad_iadd": 2,
+            "imad_mov": 15,
+            "imad_all": 619,
+            "iadd": 581,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 12,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 48,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1281,
+            "imad_mul": 592,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 592,
+            "iadd": 590,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 12,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_bls381_1t_inv_w4",
+      "curve": "bls12_381",
+      "op": "inv",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 4719,
+            "imad_mul": 2172,
+            "imad_iadd": 2,
+            "imad_mov": 111,
+            "imad_all": 2285,
+            "iadd": 2068,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 24,
+            "sts": 24,
+            "lop3": 163,
+            "sel": 90,
+            "bra": 6
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 4719,
+            "imad_mul": 2172,
+            "imad_iadd": 2,
+            "imad_mov": 111,
+            "imad_all": 2285,
+            "iadd": 2068,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 24,
+            "sts": 24,
+            "lop3": 163,
+            "sel": 90,
+            "bra": 6
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 4708,
+            "imad_mul": 2113,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 2113,
+            "iadd": 2125,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 24,
+            "sts": 24,
+            "lop3": 160,
+            "sel": 90,
+            "bra": 7
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_bls381_1t_inv_w5",
+      "curve": "bls12_381",
+      "op": "inv",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 4720,
+            "imad_mul": 2172,
+            "imad_iadd": 2,
+            "imad_mov": 112,
+            "imad_all": 2286,
+            "iadd": 2068,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 24,
+            "sts": 24,
+            "lop3": 163,
+            "sel": 90,
+            "bra": 6
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 4720,
+            "imad_mul": 2172,
+            "imad_iadd": 2,
+            "imad_mov": 112,
+            "imad_all": 2286,
+            "iadd": 2068,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 24,
+            "sts": 24,
+            "lop3": 163,
+            "sel": 90,
+            "bra": 6
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 4709,
+            "imad_mul": 2113,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 2113,
+            "iadd": 2125,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 24,
+            "sts": 24,
+            "lop3": 160,
+            "sel": 90,
+            "bra": 7
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_bls381_1t_sos_sqr",
+      "curve": "bls12_381",
+      "op": "sqr",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1075,
+            "imad_mul": 458,
+            "imad_iadd": 1,
+            "imad_mov": 29,
+            "imad_all": 488,
+            "iadd": 454,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 57,
+            "sel": 33,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1075,
+            "imad_mul": 458,
+            "imad_iadd": 1,
+            "imad_mov": 29,
+            "imad_all": 488,
+            "iadd": 454,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 57,
+            "sel": 33,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 38,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1075,
+            "imad_mul": 445,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 445,
+            "iadd": 468,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 57,
+            "sel": 33,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_bls381_2t_cios_mul",
+      "curve": "bls12_381",
+      "op": "mul",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1065,
+            "imad_mul": 334,
+            "imad_iadd": 12,
+            "imad_mov": 72,
+            "imad_all": 418,
+            "iadd": 424,
+            "shfl": 62,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 11,
+            "sel": 46,
+            "bra": 75
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1065,
+            "imad_mul": 334,
+            "imad_iadd": 12,
+            "imad_mov": 72,
+            "imad_all": 418,
+            "iadd": 424,
+            "shfl": 62,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 11,
+            "sel": 46,
+            "bra": 75
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1059,
+            "imad_mul": 304,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 304,
+            "iadd": 487,
+            "shfl": 62,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 11,
+            "sel": 45,
+            "bra": 75
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_bls381_2t_inv_w4",
+      "curve": "bls12_381",
+      "op": "inv",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 3813,
+            "imad_mul": 1182,
+            "imad_iadd": 24,
+            "imad_mov": 259,
+            "imad_all": 1465,
+            "iadd": 1530,
+            "shfl": 238,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 12,
+            "sts": 12,
+            "lop3": 46,
+            "sel": 229,
+            "bra": 234
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 3813,
+            "imad_mul": 1182,
+            "imad_iadd": 24,
+            "imad_mov": 259,
+            "imad_all": 1465,
+            "iadd": 1530,
+            "shfl": 238,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 12,
+            "sts": 12,
+            "lop3": 46,
+            "sel": 229,
+            "bra": 234
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 62,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 3804,
+            "imad_mul": 1079,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 1079,
+            "iadd": 1700,
+            "shfl": 238,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 12,
+            "sts": 12,
+            "lop3": 46,
+            "sel": 219,
+            "bra": 235
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_bls381_2t_inv_w5",
+      "curve": "bls12_381",
+      "op": "inv",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 3812,
+            "imad_mul": 1181,
+            "imad_iadd": 24,
+            "imad_mov": 259,
+            "imad_all": 1464,
+            "iadd": 1530,
+            "shfl": 238,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 12,
+            "sts": 12,
+            "lop3": 46,
+            "sel": 229,
+            "bra": 234
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 3812,
+            "imad_mul": 1181,
+            "imad_iadd": 24,
+            "imad_mov": 259,
+            "imad_all": 1464,
+            "iadd": 1530,
+            "shfl": 238,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 12,
+            "sts": 12,
+            "lop3": 46,
+            "sel": 229,
+            "bra": 234
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 62,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 3805,
+            "imad_mul": 1079,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 1079,
+            "iadd": 1700,
+            "shfl": 238,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 12,
+            "sts": 12,
+            "lop3": 46,
+            "sel": 219,
+            "bra": 235
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_bls381_2t_sos_sqr",
+      "curve": "bls12_381",
+      "op": "sqr",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 46,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 879,
+            "imad_mul": 252,
+            "imad_iadd": 0,
+            "imad_mov": 67,
+            "imad_all": 319,
+            "iadd": 339,
+            "shfl": 56,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 11,
+            "sel": 79,
+            "bra": 45
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 46,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 879,
+            "imad_mul": 252,
+            "imad_iadd": 0,
+            "imad_mov": 67,
+            "imad_all": 319,
+            "iadd": 339,
+            "shfl": 56,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 11,
+            "sel": 79,
+            "bra": 45
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 872,
+            "imad_mul": 228,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 228,
+            "iadd": 362,
+            "shfl": 56,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 11,
+            "sel": 71,
+            "bra": 45
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_1t_kar_inv",
+      "curve": "ed448",
+      "op": "inv",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 96,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 15728,
+            "imad_mul": 6155,
+            "imad_iadd": 53,
+            "imad_mov": 651,
+            "imad_all": 6859,
+            "iadd": 7835,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 132,
+            "sel": 793,
+            "bra": 12
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 96,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 15728,
+            "imad_mul": 6155,
+            "imad_iadd": 53,
+            "imad_mov": 651,
+            "imad_all": 6859,
+            "iadd": 7835,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 132,
+            "sel": 793,
+            "bra": 12
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 112,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 15671,
+            "imad_mul": 5632,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 5632,
+            "iadd": 8411,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 222,
+            "sel": 683,
+            "bra": 12
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_1t_kar_mul",
+      "curve": "ed448",
+      "op": "mul",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 840,
+            "imad_mul": 321,
+            "imad_iadd": 4,
+            "imad_mov": 25,
+            "imad_all": 350,
+            "iadd": 381,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 15,
+            "sel": 39,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 840,
+            "imad_mul": 321,
+            "imad_iadd": 4,
+            "imad_mov": 25,
+            "imad_all": 350,
+            "iadd": 381,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 15,
+            "sel": 39,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 79,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 837,
+            "imad_mul": 295,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 295,
+            "iadd": 409,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 15,
+            "sel": 38,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_1t_kar_sqr",
+      "curve": "ed448",
+      "op": "sqr",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 72,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 530,
+            "imad_mul": 164,
+            "imad_iadd": 3,
+            "imad_mov": 28,
+            "imad_all": 195,
+            "iadd": 251,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 22,
+            "sel": 22,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 72,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 530,
+            "imad_mul": 164,
+            "imad_iadd": 3,
+            "imad_mov": 28,
+            "imad_all": 195,
+            "iadd": 251,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 22,
+            "sel": 22,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 72,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 528,
+            "imad_mul": 145,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 145,
+            "iadd": 274,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 22,
+            "sel": 21,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_1t_mont224_inv",
+      "curve": "ed448",
+      "op": "inv",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 96,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 19525,
+            "imad_mul": 8079,
+            "imad_iadd": 1,
+            "imad_mov": 833,
+            "imad_all": 8913,
+            "iadd": 9513,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 327,
+            "sel": 702,
+            "bra": 12
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 96,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 19525,
+            "imad_mul": 8079,
+            "imad_iadd": 1,
+            "imad_mov": 833,
+            "imad_all": 8913,
+            "iadd": 9513,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 327,
+            "sel": 702,
+            "bra": 12
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 96,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 19534,
+            "imad_mul": 7491,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 7491,
+            "iadd": 10164,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 327,
+            "sel": 702,
+            "bra": 12
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_1t_mont224_mul",
+      "curve": "ed448",
+      "op": "mul",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 82,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1035,
+            "imad_mul": 420,
+            "imad_iadd": 2,
+            "imad_mov": 39,
+            "imad_all": 461,
+            "iadd": 463,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 26,
+            "sel": 32,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 82,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1035,
+            "imad_mul": 420,
+            "imad_iadd": 2,
+            "imad_mov": 39,
+            "imad_all": 461,
+            "iadd": 463,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 26,
+            "sel": 32,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1036,
+            "imad_mul": 390,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 390,
+            "iadd": 494,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 26,
+            "sel": 32,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_1t_mont224_sqr",
+      "curve": "ed448",
+      "op": "sqr",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 60,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 628,
+            "imad_mul": 213,
+            "imad_iadd": 1,
+            "imad_mov": 30,
+            "imad_all": 244,
+            "iadd": 297,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 26,
+            "sel": 22,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 60,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 628,
+            "imad_mul": 213,
+            "imad_iadd": 1,
+            "imad_mov": 30,
+            "imad_all": 244,
+            "iadd": 297,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 26,
+            "sel": 22,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 62,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 633,
+            "imad_mul": 193,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 193,
+            "iadd": 320,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 26,
+            "sel": 22,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_1t_solinas_mul",
+      "curve": "ed448",
+      "op": "mul",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1001,
+            "imad_mul": 422,
+            "imad_iadd": 2,
+            "imad_mov": 37,
+            "imad_all": 461,
+            "iadd": 442,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 14,
+            "sel": 31,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1001,
+            "imad_mul": 422,
+            "imad_iadd": 2,
+            "imad_mov": 37,
+            "imad_all": 461,
+            "iadd": 442,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 14,
+            "sel": 31,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 80,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 997,
+            "imad_mul": 391,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 391,
+            "iadd": 472,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 14,
+            "sel": 31,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_1t_solinas_sqr",
+      "curve": "ed448",
+      "op": "sqr",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 60,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 603,
+            "imad_mul": 214,
+            "imad_iadd": 1,
+            "imad_mov": 38,
+            "imad_all": 253,
+            "iadd": 276,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 14,
+            "sel": 21,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 60,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 603,
+            "imad_mul": 214,
+            "imad_iadd": 1,
+            "imad_mov": 38,
+            "imad_all": 253,
+            "iadd": 276,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 14,
+            "sel": 21,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 64,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 593,
+            "imad_mul": 193,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 193,
+            "iadd": 298,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 14,
+            "sel": 21,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_2t_kar_inv",
+      "curve": "ed448",
+      "op": "inv",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 72,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 13111,
+            "imad_mul": 3206,
+            "imad_iadd": 78,
+            "imad_mov": 738,
+            "imad_all": 4022,
+            "iadd": 5771,
+            "shfl": 1003,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 272,
+            "sel": 1591,
+            "bra": 207
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 72,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 13111,
+            "imad_mul": 3206,
+            "imad_iadd": 78,
+            "imad_mov": 738,
+            "imad_all": 4022,
+            "iadd": 5771,
+            "shfl": 1003,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 272,
+            "sel": 1591,
+            "bra": 207
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 72,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 13290,
+            "imad_mul": 2902,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 2902,
+            "iadd": 6228,
+            "shfl": 1003,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 272,
+            "sel": 1303,
+            "bra": 207
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_2t_kar_mul",
+      "curve": "ed448",
+      "op": "mul",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 63,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 634,
+            "imad_mul": 176,
+            "imad_iadd": 3,
+            "imad_mov": 31,
+            "imad_all": 210,
+            "iadd": 260,
+            "shfl": 44,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 56,
+            "bra": 9
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 63,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 634,
+            "imad_mul": 176,
+            "imad_iadd": 3,
+            "imad_mov": 31,
+            "imad_all": 210,
+            "iadd": 260,
+            "shfl": 44,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 56,
+            "bra": 9
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 67,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 635,
+            "imad_mul": 155,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 155,
+            "iadd": 283,
+            "shfl": 44,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 43,
+            "bra": 9
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_2t_kar_sqr",
+      "curve": "ed448",
+      "op": "sqr",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 532,
+            "imad_mul": 90,
+            "imad_iadd": 3,
+            "imad_mov": 37,
+            "imad_all": 130,
+            "iadd": 217,
+            "shfl": 37,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 74,
+            "bra": 12
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 532,
+            "imad_mul": 90,
+            "imad_iadd": 3,
+            "imad_mov": 37,
+            "imad_all": 130,
+            "iadd": 217,
+            "shfl": 37,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 74,
+            "bra": 12
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 58,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 533,
+            "imad_mul": 75,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 75,
+            "iadd": 235,
+            "shfl": 37,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 63,
+            "bra": 12
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_2t_mont224_inv",
+      "curve": "ed448",
+      "op": "inv",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 64,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 14218,
+            "imad_mul": 4181,
+            "imad_iadd": 0,
+            "imad_mov": 1010,
+            "imad_all": 5191,
+            "iadd": 6408,
+            "shfl": 951,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 338,
+            "sel": 837,
+            "bra": 350
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 64,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 14218,
+            "imad_mul": 4181,
+            "imad_iadd": 0,
+            "imad_mov": 1010,
+            "imad_all": 5191,
+            "iadd": 6408,
+            "shfl": 951,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 338,
+            "sel": 837,
+            "bra": 350
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 64,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 14219,
+            "imad_mul": 3825,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 3825,
+            "iadd": 6826,
+            "shfl": 951,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 338,
+            "sel": 728,
+            "bra": 350
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_2t_mont224_mul",
+      "curve": "ed448",
+      "op": "mul",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 53,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 708,
+            "imad_mul": 218,
+            "imad_iadd": 0,
+            "imad_mov": 41,
+            "imad_all": 259,
+            "iadd": 298,
+            "shfl": 39,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 25,
+            "sel": 35,
+            "bra": 16
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 53,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 708,
+            "imad_mul": 218,
+            "imad_iadd": 0,
+            "imad_mov": 41,
+            "imad_all": 259,
+            "iadd": 298,
+            "shfl": 39,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 25,
+            "sel": 35,
+            "bra": 16
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 699,
+            "imad_mul": 196,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 196,
+            "iadd": 320,
+            "shfl": 39,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 24,
+            "sel": 35,
+            "bra": 16
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_ed448_2t_mont224_sqr",
+      "curve": "ed448",
+      "op": "sqr",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 48,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 556,
+            "imad_mul": 121,
+            "imad_iadd": 0,
+            "imad_mov": 55,
+            "imad_all": 176,
+            "iadd": 228,
+            "shfl": 38,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 26,
+            "sel": 35,
+            "bra": 16
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 48,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 556,
+            "imad_mul": 121,
+            "imad_iadd": 0,
+            "imad_mov": 55,
+            "imad_all": 176,
+            "iadd": 228,
+            "shfl": 38,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 26,
+            "sel": 35,
+            "bra": 16
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 48,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 544,
+            "imad_mul": 105,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 105,
+            "iadd": 244,
+            "shfl": 38,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 25,
+            "sel": 27,
+            "bra": 16
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_cios_inv",
+      "curve": "nist_p384",
+      "op": "inv",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 100,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 34839,
+            "imad_mul": 11510,
+            "imad_iadd": 1,
+            "imad_mov": 5743,
+            "imad_all": 17254,
+            "iadd": 16795,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 13,
+            "sel": 700,
+            "bra": 15
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 100,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 34839,
+            "imad_mul": 11510,
+            "imad_iadd": 1,
+            "imad_mov": 5743,
+            "imad_all": 17254,
+            "iadd": 16795,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 13,
+            "sel": 700,
+            "bra": 15
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 96,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 35042,
+            "imad_mul": 11609,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 11609,
+            "iadd": 19452,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 13,
+            "sel": 700,
+            "bra": 15
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_cios_mul",
+      "curve": "nist_p384",
+      "op": "mul",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 53,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1334,
+            "imad_mul": 416,
+            "imad_iadd": 2,
+            "imad_mov": 220,
+            "imad_all": 638,
+            "iadd": 612,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 25,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 53,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1334,
+            "imad_mul": 416,
+            "imad_iadd": 2,
+            "imad_mov": 220,
+            "imad_all": 638,
+            "iadd": 612,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 25,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 48,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1339,
+            "imad_mul": 414,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 414,
+            "iadd": 711,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 25,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_cios_sqr",
+      "curve": "nist_p384",
+      "op": "sqr",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1334,
+            "imad_mul": 422,
+            "imad_iadd": 1,
+            "imad_mov": 227,
+            "imad_all": 650,
+            "iadd": 612,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 25,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1334,
+            "imad_mul": 422,
+            "imad_iadd": 1,
+            "imad_mov": 227,
+            "imad_all": 650,
+            "iadd": 612,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 25,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 37,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 1326,
+            "imad_mul": 421,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 421,
+            "iadd": 711,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 25,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_mont128_inv",
+      "curve": "nist_p384",
+      "op": "inv",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 104,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 18588,
+            "imad_mul": 6427,
+            "imad_iadd": 85,
+            "imad_mov": 442,
+            "imad_all": 6954,
+            "iadd": 9081,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 1666,
+            "sel": 700,
+            "bra": 15
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 104,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 18588,
+            "imad_mul": 6427,
+            "imad_iadd": 85,
+            "imad_mov": 442,
+            "imad_all": 6954,
+            "iadd": 9081,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 1666,
+            "sel": 700,
+            "bra": 15
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 108,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 18540,
+            "imad_mul": 6137,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 6137,
+            "iadd": 9488,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 1588,
+            "sel": 700,
+            "bra": 15
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_mont128_mul",
+      "curve": "nist_p384",
+      "op": "mul",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 55,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 877,
+            "imad_mul": 309,
+            "imad_iadd": 5,
+            "imad_mov": 16,
+            "imad_all": 330,
+            "iadd": 399,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 69,
+            "sel": 24,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 55,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 877,
+            "imad_mul": 309,
+            "imad_iadd": 5,
+            "imad_mov": 16,
+            "imad_all": 330,
+            "iadd": 399,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 69,
+            "sel": 24,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 48,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 870,
+            "imad_mul": 296,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 296,
+            "iadd": 415,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 63,
+            "sel": 24,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_mont128_sqr",
+      "curve": "nist_p384",
+      "op": "sqr",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 44,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 592,
+            "imad_mul": 162,
+            "imad_iadd": 4,
+            "imad_mov": 19,
+            "imad_all": 185,
+            "iadd": 274,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 72,
+            "sel": 26,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 44,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 592,
+            "imad_mul": 162,
+            "imad_iadd": 4,
+            "imad_mov": 19,
+            "imad_all": 185,
+            "iadd": 274,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 72,
+            "sel": 26,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 595,
+            "imad_mul": 150,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 150,
+            "iadd": 291,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 72,
+            "sel": 26,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_solinas_inv",
+      "curve": "nist_p384",
+      "op": "inv",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 100,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 16872,
+            "imad_mul": 6362,
+            "imad_iadd": 29,
+            "imad_mov": 512,
+            "imad_all": 6903,
+            "iadd": 9459,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 13,
+            "sel": 392,
+            "bra": 15
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 100,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 16872,
+            "imad_mul": 6362,
+            "imad_iadd": 29,
+            "imad_mov": 512,
+            "imad_all": 6903,
+            "iadd": 9459,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 13,
+            "sel": 392,
+            "bra": 15
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 102,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 16838,
+            "imad_mul": 6009,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 6009,
+            "iadd": 9894,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 13,
+            "sel": 364,
+            "bra": 15
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_solinas_mul",
+      "curve": "nist_p384",
+      "op": "mul",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 812,
+            "imad_mul": 307,
+            "imad_iadd": 3,
+            "imad_mov": 18,
+            "imad_all": 328,
+            "iadd": 410,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 14,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 56,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 812,
+            "imad_mul": 307,
+            "imad_iadd": 3,
+            "imad_mov": 18,
+            "imad_all": 328,
+            "iadd": 410,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 14,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 48,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 808,
+            "imad_mul": 291,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 291,
+            "iadd": 428,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 13,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_1t_solinas_sqr",
+      "curve": "nist_p384",
+      "op": "sqr",
+      "threads_per_elem": 1,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 44,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 531,
+            "imad_mul": 159,
+            "imad_iadd": 2,
+            "imad_mov": 18,
+            "imad_all": 179,
+            "iadd": 290,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 14,
+            "bra": 3
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 44,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 531,
+            "imad_mul": 159,
+            "imad_iadd": 2,
+            "imad_mov": 18,
+            "imad_all": 179,
+            "iadd": 290,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 14,
+            "bra": 3
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 536,
+            "imad_mul": 145,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 145,
+            "iadd": 307,
+            "shfl": 0,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 12,
+            "sel": 13,
+            "bra": 3
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_2t_mont128_inv",
+      "curve": "nist_p384",
+      "op": "inv",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 72,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 14802,
+            "imad_mul": 3256,
+            "imad_iadd": 84,
+            "imad_mov": 1023,
+            "imad_all": 4363,
+            "iadd": 7501,
+            "shfl": 912,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 278,
+            "sel": 1056,
+            "bra": 547
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 72,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 14802,
+            "imad_mul": 3256,
+            "imad_iadd": 84,
+            "imad_mov": 1023,
+            "imad_all": 4363,
+            "iadd": 7501,
+            "shfl": 912,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 278,
+            "sel": 1056,
+            "bra": 547
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 78,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 14802,
+            "imad_mul": 2929,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 2929,
+            "iadd": 8007,
+            "shfl": 912,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 278,
+            "sel": 956,
+            "bra": 547
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_2t_mont128_mul",
+      "curve": "nist_p384",
+      "op": "mul",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 47,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 667,
+            "imad_mul": 164,
+            "imad_iadd": 3,
+            "imad_mov": 40,
+            "imad_all": 207,
+            "iadd": 309,
+            "shfl": 35,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 42,
+            "bra": 22
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 47,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 380,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 667,
+            "imad_mul": 164,
+            "imad_iadd": 3,
+            "imad_mov": 40,
+            "imad_all": 207,
+            "iadd": 309,
+            "shfl": 35,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 42,
+            "bra": 22
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 52,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 656,
+            "imad_mul": 144,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 144,
+            "iadd": 333,
+            "shfl": 35,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 20,
+            "sel": 42,
+            "bra": 22
+          }
+        }
+      }
+    },
+    {
+      "kernel": "k_bench_p384_2t_mont128_sqr",
+      "curve": "nist_p384",
+      "op": "sqr",
+      "threads_per_elem": 2,
+      "archs": {
+        "sm_86": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 540,
+            "imad_mul": 86,
+            "imad_iadd": 3,
+            "imad_mov": 46,
+            "imad_all": 135,
+            "iadd": 256,
+            "shfl": 34,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 42,
+            "bra": 22
+          }
+        },
+        "sm_89": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 372,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 540,
+            "imad_mul": 86,
+            "imad_iadd": 3,
+            "imad_mov": 46,
+            "imad_all": 135,
+            "iadd": 256,
+            "shfl": 34,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 42,
+            "bra": 22
+          }
+        },
+        "sm_120": {
+          "ptxas": {
+            "regs": 40,
+            "stack_bytes": 0,
+            "spill_stores_bytes": 0,
+            "spill_loads_bytes": 0,
+            "static_smem_bytes": 0,
+            "cmem0_bytes": 0,
+            "barriers": 0
+          },
+          "sass": {
+            "total_sass": 539,
+            "imad_mul": 72,
+            "imad_iadd": 0,
+            "imad_mov": 0,
+            "imad_all": 72,
+            "iadd": 274,
+            "shfl": 34,
+            "ldl": 0,
+            "stl": 0,
+            "lds": 0,
+            "sts": 0,
+            "lop3": 21,
+            "sel": 34,
+            "bra": 22
+          }
+        }
+      }
+    }
+  ]
+}

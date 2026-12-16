@@ -1,0 +1,6 @@
+=== ECC BEFORE ===
+name, driver_version, pstate, utilization.gpu [%], power.limit [W], ecc.mode.current, ecc.errors.uncorrected.volatile.total
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, P8, 0 %, 300.00 W, Enabled, 0
+=== ECC AFTER ===
+name, driver_version, pstate, utilization.gpu [%], power.limit [W], ecc.mode.current, ecc.errors.uncorrected.volatile.total
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, P3, 0 %, 300.00 W, Enabled, 0

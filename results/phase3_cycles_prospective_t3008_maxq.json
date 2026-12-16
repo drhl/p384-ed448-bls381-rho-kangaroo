@@ -1,0 +1,65 @@
+{
+  "schema_version": "phase2_cycles_z2_vs_z6_v1",
+  "cycle_seed": 0,
+  "min_cycle_steps": 3008,
+  "gpu": {
+    "name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "compute_capability": "sm_120",
+    "multiprocessors": 188,
+    "cuda_runtime_version": 13000,
+    "cuda_driver_version": 13030
+  },
+  "invariants": {
+    "total_len2": 0,
+    "total_len3": 0,
+    "total_suspect_overflow": 0,
+    "len2_and_len3_zero_passed": true
+  },
+  "goodness_of_fit": {
+    "p384_z2_df6_finite_k_chi2": 13.0244,
+    "p384_z2_df6_finite_k_p": 0.042650,
+    "p384_z2_df6_asymp_chi2": 20.0872,
+    "p384_z2_df6_asymp_p": 0.002672,
+    "bls381_z6_df6_finite_k_chi2": 12.6507,
+    "bls381_z6_df6_finite_k_p": 0.048930,
+    "bls381_z6_df6_asymp_chi2": 17.0360,
+    "bls381_z6_df6_asymp_p": 0.009152
+  },
+  "z2_vs_z6_ratio": {
+    "theoretical_ratio": 9.0,
+    "pooled_c_z2": 0.248429,
+    "pooled_c_z6": 0.027455,
+    "pooled_empirical_ratio": 9.0487,
+    "pooled_ratio_ci95_lo": 8.9442,
+    "pooled_ratio_ci95_hi": 9.1545,
+    "per_k": [
+      {"K": 64, "rate_z2": 6.159783e-05, "rate_z6": 6.901799e-06, "empirical_ratio": 8.9249, "ci95_lo": 8.8066, "ci95_hi": 9.0448},
+      {"K": 128, "rate_z2": 1.527606e-05, "rate_z6": 1.753368e-06, "empirical_ratio": 8.7124, "ci95_lo": 8.4844, "ci95_hi": 8.9465},
+      {"K": 256, "rate_z2": 3.819878e-06, "rate_z6": 4.187705e-07, "empirical_ratio": 9.1216, "ci95_lo": 8.6410, "ci95_hi": 9.6290},
+      {"K": 1024, "rate_z2": 2.316909e-07, "rate_z6": 2.676678e-08, "empirical_ratio": 8.6559, "ci95_lo": 6.9837, "ci95_hi": 10.7285},
+      {"K": 4096, "rate_z2": 1.337358e-08, "rate_z6": 2.352573e-09, "empirical_ratio": 5.6847, "ci95_lo": 3.4964, "ci95_hi": 9.2425},
+      {"K": 16384, "rate_z2": 1.082184e-09, "rate_z6": 8.324489e-11, "empirical_ratio": 13.0000, "ci95_lo": 1.7006, "ci95_hi": 99.3787}
+    ]
+  },
+  "p384_z2": [
+    {"curve": "nist_p384", "symmetry": "Z/2", "group_order": 2, "engine": "p384_1t_solinas", "K": 64, "total_ops": 3474456576, "elapsed_s": 5.2314, "escape_count": 27160409, "brent_suspects": 221108, "brent_false_positives": 0, "len2": 0, "len3": 0, "len4": 214019, "len_gt4": 7089, "suspect_overflow": 0, "expected_len4_asymp": 212064.0000, "expected_len4_finite_k": 215377.5000, "obs_rate_len4": 6.159783e-05, "poisson_p_asymp": 0.000022, "poisson_p_finite_k": 0.003402},
+    {"curve": "nist_p384", "symmetry": "Z/2", "group_order": 2, "engine": "p384_1t_solinas", "K": 128, "total_ops": 3474456576, "elapsed_s": 2.4401, "escape_count": 13571117, "brent_suspects": 53974, "brent_false_positives": 1, "len2": 0, "len3": 0, "len4": 53076, "len_gt4": 897, "suspect_overflow": 0, "expected_len4_asymp": 53016.0000, "expected_len4_finite_k": 53430.1875, "obs_rate_len4": 1.527606e-05, "poisson_p_asymp": 0.749831, "poisson_p_finite_k": 0.125746},
+    {"curve": "nist_p384", "symmetry": "Z/2", "group_order": 2, "engine": "p384_1t_solinas", "K": 256, "total_ops": 3474456576, "elapsed_s": 1.7806, "escape_count": 6787514, "brent_suspects": 13387, "brent_false_positives": 1, "len2": 0, "len3": 0, "len4": 13272, "len_gt4": 114, "suspect_overflow": 0, "expected_len4_asymp": 13254.0000, "expected_len4_finite_k": 13305.7734, "obs_rate_len4": 3.819878e-06, "poisson_p_asymp": 0.877769, "poisson_p_finite_k": 0.774013},
+    {"curve": "nist_p384", "symmetry": "Z/2", "group_order": 2, "engine": "p384_1t_solinas", "K": 1024, "total_ops": 3474456576, "elapsed_s": 1.5761, "escape_count": 1696946, "brent_suspects": 806, "brent_false_positives": 1, "len2": 0, "len3": 0, "len4": 805, "len_gt4": 0, "suspect_overflow": 0, "expected_len4_asymp": 828.3750, "expected_len4_finite_k": 829.1840, "obs_rate_len4": 2.316909e-07, "poisson_p_asymp": 0.427974, "poisson_p_finite_k": 0.411855},
+    {"curve": "nist_p384", "symmetry": "Z/2", "group_order": 2, "engine": "p384_1t_solinas", "K": 4096, "total_ops": 6505365504, "elapsed_s": 2.8894, "escape_count": 795973, "brent_suspects": 89, "brent_false_positives": 2, "len2": 0, "len3": 0, "len4": 87, "len_gt4": 0, "suspect_overflow": 0, "expected_len4_asymp": 96.9375, "expected_len4_finite_k": 96.9612, "obs_rate_len4": 1.337358e-08, "poisson_p_asymp": 0.338303, "poisson_p_finite_k": 0.337111},
+    {"curve": "nist_p384", "symmetry": "Z/2", "group_order": 2, "engine": "p384_1t_solinas", "K": 16384, "total_ops": 12012748800, "elapsed_s": 5.2900, "escape_count": 366161, "brent_suspects": 19, "brent_false_positives": 6, "len2": 0, "len3": 0, "len4": 13, "len_gt4": 0, "suspect_overflow": 0, "expected_len4_asymp": 11.1877, "expected_len4_finite_k": 11.1884, "obs_rate_len4": 1.082184e-09, "poisson_p_asymp": 0.664025, "poisson_p_finite_k": 0.664177}
+  ],
+  "bls381_z6": [
+    {"curve": "bls12_381", "symmetry": "Z/6", "group_order": 6, "engine": "bls381_1t_cios_w4_z6", "K": 64, "total_ops": 3474456576, "elapsed_s": 3.8139, "escape_count": 45236364, "brent_suspects": 24256, "brent_false_positives": 0, "len2": 0, "len3": 0, "len4": 23980, "len_gt4": 276, "suspect_overflow": 0, "expected_len4_asymp": 23562.6667, "expected_len4_finite_k": 24421.7222, "obs_rate_len4": 6.901799e-06, "poisson_p_asymp": 0.006756, "poisson_p_finite_k": 0.004642},
+    {"curve": "bls12_381", "symmetry": "Z/6", "group_order": 6, "engine": "bls381_1t_cios_w4_z6", "K": 128, "total_ops": 3474456576, "elapsed_s": 3.2090, "escape_count": 22625125, "brent_suspects": 6125, "brent_false_positives": 0, "len2": 0, "len3": 0, "len4": 6092, "len_gt4": 33, "suspect_overflow": 0, "expected_len4_asymp": 5890.6667, "expected_len4_finite_k": 5998.0486, "obs_rate_len4": 1.753368e-06, "poisson_p_asymp": 0.009209, "poisson_p_finite_k": 0.227940},
+    {"curve": "bls12_381", "symmetry": "Z/6", "group_order": 6, "engine": "bls381_1t_cios_w4_z6", "K": 256, "total_ops": 3474456576, "elapsed_s": 3.1443, "escape_count": 11311408, "brent_suspects": 1460, "brent_false_positives": 0, "len2": 0, "len3": 0, "len4": 1455, "len_gt4": 5, "suspect_overflow": 0, "expected_len4_asymp": 1472.6667, "expected_len4_finite_k": 1486.0894, "obs_rate_len4": 4.187705e-07, "poisson_p_asymp": 0.657146, "poisson_p_finite_k": 0.428413},
+    {"curve": "bls12_381", "symmetry": "Z/6", "group_order": 6, "engine": "bls381_1t_cios_w4_z6", "K": 1024, "total_ops": 3474456576, "elapsed_s": 3.1159, "escape_count": 2827576, "brent_suspects": 94, "brent_false_positives": 1, "len2": 0, "len3": 0, "len4": 93, "len_gt4": 0, "suspect_overflow": 0, "expected_len4_asymp": 92.0417, "expected_len4_finite_k": 92.2514, "obs_rate_len4": 2.676678e-08, "poisson_p_asymp": 0.948083, "poisson_p_finite_k": 0.965511},
+    {"curve": "bls12_381", "symmetry": "Z/6", "group_order": 6, "engine": "bls381_1t_cios_w4_z6", "K": 4096, "total_ops": 8501329920, "elapsed_s": 7.4990, "escape_count": 1728909, "brent_suspects": 21, "brent_false_positives": 1, "len2": 0, "len3": 0, "len4": 20, "len_gt4": 0, "suspect_overflow": 0, "expected_len4_asymp": 14.0755, "expected_len4_finite_k": 14.0835, "obs_rate_len4": 2.352573e-09, "poisson_p_asymp": 0.159264, "poisson_p_finite_k": 0.159937},
+    {"curve": "bls12_381", "symmetry": "Z/6", "group_order": 6, "engine": "bls381_1t_cios_w4_z6", "K": 16384, "total_ops": 12012748800, "elapsed_s": 10.6061, "escape_count": 612050, "brent_suspects": 5, "brent_false_positives": 4, "len2": 0, "len3": 0, "len4": 1, "len_gt4": 0, "suspect_overflow": 0, "expected_len4_asymp": 1.2431, "expected_len4_finite_k": 1.2433, "obs_rate_len4": 8.324489e-11, "poisson_p_asymp": 1.000000, "poisson_p_finite_k": 1.000000}
+  ],
+  "ed448_z2_validation": [
+    {"curve": "ed448", "symmetry": "Z/2", "group_order": 2, "engine": "ed448_1t_karatsuba", "K": 256, "total_ops": 3474456576, "elapsed_s": 2.0327, "escape_count": 6786919, "brent_suspects": 13121, "brent_false_positives": 1, "len2": 0, "len3": 0, "len4": 13013, "len_gt4": 107, "suspect_overflow": 0, "expected_len4_asymp": 13254.0000, "expected_len4_finite_k": 13305.7734, "obs_rate_len4": 3.745334e-06, "poisson_p_asymp": 0.036266, "poisson_p_finite_k": 0.011032},
+    {"curve": "ed448", "symmetry": "Z/2", "group_order": 2, "engine": "ed448_1t_karatsuba", "K": 1024, "total_ops": 3474456576, "elapsed_s": 1.8792, "escape_count": 1698114, "brent_suspects": 823, "brent_false_positives": 0, "len2": 0, "len3": 0, "len4": 821, "len_gt4": 2, "suspect_overflow": 0, "expected_len4_asymp": 828.3750, "expected_len4_finite_k": 829.1840, "obs_rate_len4": 2.362959e-07, "poisson_p_asymp": 0.815450, "poisson_p_finite_k": 0.793737},
+    {"curve": "ed448", "symmetry": "Z/2", "group_order": 2, "engine": "ed448_1t_karatsuba", "K": 4096, "total_ops": 5026873344, "elapsed_s": 2.7072, "escape_count": 613033, "brent_suspects": 70, "brent_false_positives": 2, "len2": 0, "len3": 0, "len4": 68, "len_gt4": 0, "suspect_overflow": 0, "expected_len4_asymp": 74.9062, "expected_len4_finite_k": 74.9245, "obs_rate_len4": 1.352730e-08, "poisson_p_asymp": 0.464436, "poisson_p_finite_k": 0.463165}
+  ]
+}

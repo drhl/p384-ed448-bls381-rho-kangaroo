@@ -1,0 +1,33 @@
+# Enforce LF line endings across all text, source, data, and manifest files
+* text=auto eol=lf
+
+*.json text eol=lf
+*.csv text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.tex text eol=lf
+*.bib text eol=lf
+*.cuh text eol=lf
+*.cu text eol=lf
+*.hpp text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.c text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+results/SHA256SUMS text eol=lf
+CMakeLists.txt text eol=lf
+Dockerfile text eol=lf
+Makefile text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.pdf binary
+*.bin binary

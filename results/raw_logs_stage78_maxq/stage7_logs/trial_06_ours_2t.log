@@ -1,0 +1,10 @@
+# cmd: /var/tmp/p384_stage78_rerun/build/bench_walks_gpu --mode p384-prod --warmup-sec 5 --seconds 20 --p384-champ p384_2t_solinas --p384-champ-geom b512_k2_c1_m16 --out /var/tmp/p384_stage78_rerun/stage7_trials/trial_06_ours_2t.json
+# trial: 6 | perm_id: P0 | trial_order: A B C | position_in_trial: 2
+# wall_start_utc: 2026-12-16T05:25:44.638575Z
+# wall_end_utc: 2026-12-16T05:26:13.023079Z
+# wall_elapsed_s: 28.3845
+GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition (sm_120, 188 SMs, L2=128.0 MiB, 95.01 GiB) | CUDA rt=13000 drv=13030 | NVML=ACTIVE
+[P384-PROD] p384_2t_solinas inline 32B memcmp replay: 64/64 PASS (ovf=0, malformed=0)
+[P384-PROD] p384_2t_solinas active in-session warmup (5s) before timed NVML window...
+[P384-PROD] p384_2t_solinas (b512_k2_c1_m16) | 21.68 s | 31541166080 ops | 1.4546 G it/s | P_steady=300.11 W (raw=300.10 W, n=20/22) | clk=2024 MHz (mem=13365 MHz) | T=85.7 C | eff=4.8468 M it/s/W | dp=7424 ovf=0
+Saved P-384 production JSON to: /var/tmp/p384_stage78_rerun/stage7_trials/trial_06_ours_2t.json

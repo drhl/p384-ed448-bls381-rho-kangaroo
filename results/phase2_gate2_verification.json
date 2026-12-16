@@ -1,0 +1,39 @@
+{
+  "schema_version": "phase2_gate2_verification_v1",
+  "gpu_name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "sm_count": 82,
+  "l2_cache_bytes": 67108864,
+  "p384_2t_solinas_100k_checks": 300000,
+  "p384_2t_solinas_100k_passed": true,
+  "zero_dp_fail_loud_rejected": true,
+  "all_passed": true,
+  "walk_engines": [
+    {"engine": "p384_1t_solinas", "curve": "nist_p384", "threads_per_elem": 1, "n_walkers": 2048, "n_steps": 64, "walker_steps": 131072, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 1127, "passed": true},
+    {"engine": "p384_1t_mont128", "curve": "nist_p384", "threads_per_elem": 1, "n_walkers": 2048, "n_steps": 64, "walker_steps": 131072, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 1029, "passed": true},
+    {"engine": "p384_1t_cios", "curve": "nist_p384", "threads_per_elem": 1, "n_walkers": 2048, "n_steps": 64, "walker_steps": 131072, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 1029, "passed": true},
+    {"engine": "p384_2t_solinas", "curve": "nist_p384", "threads_per_elem": 2, "n_walkers": 1024, "n_steps": 64, "walker_steps": 65536, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 567, "passed": true},
+    {"engine": "p384_2t_mont128", "curve": "nist_p384", "threads_per_elem": 2, "n_walkers": 1024, "n_steps": 64, "walker_steps": 65536, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 518, "passed": true},
+    {"engine": "ed448_1t_karatsuba", "curve": "ed448", "threads_per_elem": 1, "n_walkers": 2048, "n_steps": 64, "walker_steps": 131072, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 1064, "passed": true},
+    {"engine": "ed448_1t_mont224", "curve": "ed448", "threads_per_elem": 1, "n_walkers": 2048, "n_steps": 64, "walker_steps": 131072, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 1129, "passed": true},
+    {"engine": "ed448_2t_karatsuba", "curve": "ed448", "threads_per_elem": 2, "n_walkers": 1024, "n_steps": 64, "walker_steps": 65536, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 554, "passed": true},
+    {"engine": "ed448_2t_mont224", "curve": "ed448", "threads_per_elem": 2, "n_walkers": 1024, "n_steps": 64, "walker_steps": 65536, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 579, "passed": true},
+    {"engine": "bls381_1t_cios_z6", "curve": "bls12_381", "threads_per_elem": 1, "n_walkers": 2048, "n_steps": 64, "walker_steps": 131072, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 1679, "passed": true},
+    {"engine": "bls381_2t_cios_z6", "curve": "bls12_381", "threads_per_elem": 2, "n_walkers": 1024, "n_steps": 64, "walker_steps": 65536, "mismatches": 0, "dbl_count": 2, "inv_count": 2, "inf_count": 4, "escape_count": 825, "passed": true}
+  ],
+  "confirm_cycles": [
+    {"engine": "p384_1t_solinas", "curve": "nist_p384", "len2": 0, "len3": 0, "len4": 23522, "len_gt4": 44747, "false_positives": 16, "suspect_overflow": 0, "passed": true},
+    {"engine": "p384_2t_solinas", "curve": "nist_p384", "len2": 0, "len3": 0, "len4": 11499, "len_gt4": 22630, "false_positives": 8, "suspect_overflow": 0, "passed": true},
+    {"engine": "ed448_1t_karatsuba", "curve": "ed448", "len2": 0, "len3": 0, "len4": 23505, "len_gt4": 44873, "false_positives": 10, "suspect_overflow": 0, "passed": true},
+    {"engine": "ed448_2t_karatsuba", "curve": "ed448", "len2": 0, "len3": 0, "len4": 11841, "len_gt4": 22466, "false_positives": 6, "suspect_overflow": 0, "passed": true},
+    {"engine": "bls381_1t_cios_z6", "curve": "bls12_381", "len2": 0, "len3": 0, "len4": 2868, "len_gt4": 2188, "false_positives": 10, "suspect_overflow": 0, "passed": true},
+    {"engine": "bls381_2t_cios_z6", "curve": "bls12_381", "len2": 0, "len3": 0, "len4": 1481, "len_gt4": 1099, "false_positives": 6, "suspect_overflow": 0, "passed": true}
+  ],
+  "dp_memcmp_replays": [
+    {"engine": "p384_1t_solinas", "curve": "nist_p384", "threads_per_elem": 1, "dp_emitted": 306, "dp_overflow": 0, "replayed": 64, "memcmp_pass": 64, "trap_flag_replayed": 35, "malformed": 0, "dp_replay_gate_passed": true},
+    {"engine": "p384_2t_solinas", "curve": "nist_p384", "threads_per_elem": 2, "dp_emitted": 131, "dp_overflow": 0, "replayed": 64, "memcmp_pass": 64, "trap_flag_replayed": 31, "malformed": 0, "dp_replay_gate_passed": true},
+    {"engine": "ed448_1t_karatsuba", "curve": "ed448", "threads_per_elem": 1, "dp_emitted": 235, "dp_overflow": 0, "replayed": 64, "memcmp_pass": 64, "trap_flag_replayed": 38, "malformed": 0, "dp_replay_gate_passed": true},
+    {"engine": "ed448_2t_karatsuba", "curve": "ed448", "threads_per_elem": 2, "dp_emitted": 120, "dp_overflow": 0, "replayed": 64, "memcmp_pass": 64, "trap_flag_replayed": 34, "malformed": 0, "dp_replay_gate_passed": true},
+    {"engine": "bls381_1t_cios_z6", "curve": "bls12_381", "threads_per_elem": 1, "dp_emitted": 254, "dp_overflow": 0, "replayed": 64, "memcmp_pass": 64, "trap_flag_replayed": 49, "malformed": 0, "dp_replay_gate_passed": true},
+    {"engine": "bls381_2t_cios_z6", "curve": "bls12_381", "threads_per_elem": 2, "dp_emitted": 132, "dp_overflow": 0, "replayed": 64, "memcmp_pass": 64, "trap_flag_replayed": 52, "malformed": 0, "dp_replay_gate_passed": true}
+  ]
+}

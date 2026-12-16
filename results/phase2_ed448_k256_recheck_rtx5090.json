@@ -1,0 +1,39 @@
+{
+  "schema_version": "phase2_ed448_k256_recheck_v1",
+  "filter": "ed448_256",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "compute_capability": "sm_120",
+    "multiprocessors": 82,
+    "cuda_runtime_version": 13010,
+    "cuda_driver_version": 13040
+  },
+  "invariants": {
+    "total_len2": 0,
+    "total_len3": 0,
+    "total_brent_false_positives": 1,
+    "total_suspect_overflow": 0,
+    "len2_and_len3_zero_passed": true
+  },
+  "pooled_summary": {
+    "num_seeds": 3,
+    "K": 256,
+    "total_ops": 3022848000,
+    "total_len4": 11461,
+    "total_len_gt4": 95,
+    "total_expected_len4_finite_k": 11576.2939,
+    "total_expected_len4_asymp": 11531.2500,
+    "pooled_obs_rate_len4": 3.791458e-06,
+    "pooled_poisson_p_finite_k": 0.285906,
+    "pooled_poisson_p_asymp": 0.516569,
+    "chi2_df_n_finite_k": 1.6325,
+    "chi2_p_finite_k": 0.652036,
+    "chi2_df_n_asymp": 0.9141,
+    "chi2_p_asymp": 0.822017
+  },
+  "runs": [
+    {"cycle_seed": 20260301, "curve": "ed448", "symmetry": "Z/2", "group_order": 2, "engine": "ed448_1t_karatsuba", "K": 256, "total_ops": 1007616000, "elapsed_s": 1.9189, "escape_count": 1967210, "brent_suspects": 3846, "brent_false_positives": 0, "len2": 0, "len3": 0, "len4": 3818, "len_gt4": 28, "suspect_overflow": 0, "expected_len4_asymp": 3843.7500, "expected_len4_finite_k": 3858.7646, "obs_rate_len4": 3.789142e-06, "poisson_p_asymp": 0.685458, "poisson_p_finite_k": 0.517871},
+    {"cycle_seed": 20260302, "curve": "ed448", "symmetry": "Z/2", "group_order": 2, "engine": "ed448_1t_karatsuba", "K": 256, "total_ops": 1007616000, "elapsed_s": 1.9491, "escape_count": 1967389, "brent_suspects": 3878, "brent_false_positives": 1, "len2": 0, "len3": 0, "len4": 3852, "len_gt4": 25, "suspect_overflow": 0, "expected_len4_asymp": 3843.7500, "expected_len4_finite_k": 3858.7646, "obs_rate_len4": 3.822885e-06, "poisson_p_asymp": 0.898426, "poisson_p_finite_k": 0.921779},
+    {"cycle_seed": 20260303, "curve": "ed448", "symmetry": "Z/2", "group_order": 2, "engine": "ed448_1t_karatsuba", "K": 256, "total_ops": 1007616000, "elapsed_s": 1.9384, "escape_count": 1968198, "brent_suspects": 3833, "brent_false_positives": 0, "len2": 0, "len3": 0, "len4": 3791, "len_gt4": 42, "suspect_overflow": 0, "expected_len4_asymp": 3843.7500, "expected_len4_finite_k": 3858.7646, "obs_rate_len4": 3.762346e-06, "poisson_p_asymp": 0.399791, "poisson_p_finite_k": 0.278669}
+  ]
+}

@@ -1,0 +1,11 @@
+# trial: 0 | perm_id: P0 | trial_order: A B C | position_in_trial: 0
+# cmd: ./nist/bench 256 rho 16 512
+# wall_start_utc: 2026-12-16T04:26:27.935336Z
+# wall_end_utc: 2026-12-16T04:34:02.672169Z
+# elapsed_s: 454.7368
+# t_start_epoch: 1797395187.935
+# t_p256_done_epoch: 1797395258.401
+# t_p384_done_epoch: 1797395642.617
+GPU NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition cc 12.0 SMs=188 regs/SM=65536 NIST_PTX=1
+P-256 rho: walks=12320768 threads/blk=256 blocks=3008 W=16  1.158 Gstep/s  (356 DPs, dp_bits=24)
+P-384 rho: walks=12320768 threads/blk=256 blocks=3008 W=16  0.339 Gstep/s  (368 DPs, dp_bits=24)

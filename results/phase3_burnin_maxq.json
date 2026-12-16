@@ -1,0 +1,7929 @@
+{
+  "schema_version": "phase3_burnin_maxq_v2",
+  "burnin_mode": "burnin-all",
+  "target_duration_s_per_curve": 300,
+  "scope_note": "bench_walks_gpu --mode burnin-all sequential 1 Hz NVML sustained burn-in across P-384, Ed448, and BLS12-381",
+  "ecc_check": {
+    "mode_before": "Enabled",
+    "mode_after": "Enabled",
+    "uncorrected_volatile_before": 0,
+    "uncorrected_volatile_after": 0,
+    "uncorrected_volatile_delta": 0,
+    "zero_uncorrected_ecc_errors": true
+  },
+  "nvml_steady_state_summary": {
+    "samples": 315,
+    "power_w_mean": 300.0,
+    "power_w_cv_pct": 0.1428,
+    "sm_clock_mhz_mean": 1857.7,
+    "sm_clock_mhz_cv_pct": 0.4245,
+    "temp_c_mean": 86.1,
+    "temp_c_max": 88.0
+  },
+  "per_curve_nvml_steady_state_summary": {
+    "nist_p384": {
+      "samples": 315,
+      "power_w_mean": 300.0,
+      "power_w_cv_pct": 0.1428,
+      "sm_clock_mhz_mean": 1857.7,
+      "sm_clock_mhz_cv_pct": 0.4245,
+      "temp_c_mean": 86.1,
+      "temp_c_max": 88.0
+    },
+    "ed448": {
+      "samples": 308,
+      "power_w_mean": 299.97,
+      "power_w_cv_pct": 0.1366,
+      "sm_clock_mhz_mean": 1669.4,
+      "sm_clock_mhz_cv_pct": 0.6984,
+      "temp_c_mean": 86.0,
+      "temp_c_max": 86.0
+    },
+    "bls12_381": {
+      "samples": 303,
+      "power_w_mean": 299.82,
+      "power_w_cv_pct": 0.2363,
+      "sm_clock_mhz_mean": 1727.5,
+      "sm_clock_mhz_cv_pct": 1.9382,
+      "temp_c_mean": 86.1,
+      "temp_c_max": 87.0
+    }
+  },
+  "burnin_all": {
+    "schema_version": "phase3_burnin_all_v1",
+    "target_seconds_per_curve": 300,
+    "warmup_seconds": 30,
+    "gpu": {
+      "name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "compute_capability": "sm_120",
+      "multiprocessors": 188,
+      "l2_cache_mib": 128.0,
+      "cuda_runtime_version": 13000,
+      "cuda_driver_version": 13030,
+      "nvml_active": true
+    },
+    "all_curves_passed": true,
+    "all_inline_memcmp_passed": true,
+    "total_dp_overflow": 0,
+    "curves": [
+      {
+        "curve": "nist_p384",
+        "engine": "p384_1t_solinas",
+        "geometry": "b512_k2_c1_m12",
+        "regs_per_thread": 128,
+        "local_bytes": 0,
+        "dynamic_smem_bytes": 43008,
+        "active_warps_per_sm": 16,
+        "n_walkers": 1155072,
+        "l2_state_mib": 163.03,
+        "total_steps": 596480,
+        "total_ops": 688977346560,
+        "elapsed_s": 326.0464,
+        "gits": 2.113126,
+        "mean_power_w": 299.5,
+        "mean_sm_clock_mhz": 1860.0,
+        "mean_temp_c": 85.9,
+        "efficiency_mits_per_w": 7.0555,
+        "dp_emitted": 164211,
+        "dp_overflow": 0,
+        "inline_memcmp_passed": 64,
+        "inline_memcmp_checked": 64,
+        "nvml_1hz_series": [
+          {
+            "t_s": 0.0,
+            "power_w": 210.83,
+            "temp_c": 76.0,
+            "sm_clock_mhz": 2220.0
+          },
+          {
+            "t_s": 1.0,
+            "power_w": 241.79,
+            "temp_c": 79.0,
+            "sm_clock_mhz": 2040.0
+          },
+          {
+            "t_s": 2.0,
+            "power_w": 303.28,
+            "temp_c": 79.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 3.0,
+            "power_w": 299.9,
+            "temp_c": 80.0,
+            "sm_clock_mhz": 1897.0
+          },
+          {
+            "t_s": 4.0,
+            "power_w": 300.1,
+            "temp_c": 80.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 5.0,
+            "power_w": 299.5,
+            "temp_c": 80.0,
+            "sm_clock_mhz": 1890.0
+          },
+          {
+            "t_s": 6.0,
+            "power_w": 300.01,
+            "temp_c": 80.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 7.0,
+            "power_w": 300.03,
+            "temp_c": 81.0,
+            "sm_clock_mhz": 1890.0
+          },
+          {
+            "t_s": 8.0,
+            "power_w": 299.19,
+            "temp_c": 81.0,
+            "sm_clock_mhz": 1890.0
+          },
+          {
+            "t_s": 9.0,
+            "power_w": 300.09,
+            "temp_c": 81.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 10.0,
+            "power_w": 299.5,
+            "temp_c": 81.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 11.0,
+            "power_w": 299.94,
+            "temp_c": 81.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 12.0,
+            "power_w": 300.04,
+            "temp_c": 82.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 13.0,
+            "power_w": 299.97,
+            "temp_c": 82.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 14.0,
+            "power_w": 299.93,
+            "temp_c": 82.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 15.0,
+            "power_w": 301.18,
+            "temp_c": 82.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 16.0,
+            "power_w": 299.71,
+            "temp_c": 82.0,
+            "sm_clock_mhz": 1882.0
+          },
+          {
+            "t_s": 17.0,
+            "power_w": 299.99,
+            "temp_c": 82.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 18.0,
+            "power_w": 299.93,
+            "temp_c": 83.0,
+            "sm_clock_mhz": 1882.0
+          },
+          {
+            "t_s": 19.0,
+            "power_w": 299.98,
+            "temp_c": 83.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 20.0,
+            "power_w": 300.75,
+            "temp_c": 83.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 21.0,
+            "power_w": 300.02,
+            "temp_c": 83.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 22.0,
+            "power_w": 300.04,
+            "temp_c": 83.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 23.0,
+            "power_w": 300.0,
+            "temp_c": 83.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 24.0,
+            "power_w": 299.93,
+            "temp_c": 83.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 25.0,
+            "power_w": 300.08,
+            "temp_c": 83.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 26.0,
+            "power_w": 300.05,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 27.0,
+            "power_w": 299.98,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 28.0,
+            "power_w": 299.94,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 29.0,
+            "power_w": 300.6,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 30.0,
+            "power_w": 299.96,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 31.0,
+            "power_w": 299.85,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 32.0,
+            "power_w": 299.73,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 33.0,
+            "power_w": 300.0,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 34.0,
+            "power_w": 300.03,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 35.0,
+            "power_w": 300.99,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 36.0,
+            "power_w": 299.91,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 37.0,
+            "power_w": 299.82,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 38.0,
+            "power_w": 300.63,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 39.0,
+            "power_w": 299.78,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 40.0,
+            "power_w": 300.61,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1875.0
+          },
+          {
+            "t_s": 41.0,
+            "power_w": 299.83,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 42.0,
+            "power_w": 300.18,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 43.0,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 44.0,
+            "power_w": 299.84,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 45.0,
+            "power_w": 300.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 46.0,
+            "power_w": 299.84,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 47.0,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 48.0,
+            "power_w": 300.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 49.0,
+            "power_w": 299.8,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 50.0,
+            "power_w": 300.42,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 51.0,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1837.0
+          },
+          {
+            "t_s": 52.0,
+            "power_w": 300.13,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 53.0,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 54.0,
+            "power_w": 299.25,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 55.0,
+            "power_w": 299.95,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 56.0,
+            "power_w": 298.94,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 57.0,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 58.0,
+            "power_w": 299.33,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 59.0,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 60.0,
+            "power_w": 299.79,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 61.0,
+            "power_w": 300.24,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 62.0,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 63.0,
+            "power_w": 300.85,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 64.0,
+            "power_w": 299.87,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 65.0,
+            "power_w": 299.85,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 66.01,
+            "power_w": 299.93,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 67.01,
+            "power_w": 300.08,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 68.01,
+            "power_w": 300.43,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 69.01,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 70.01,
+            "power_w": 299.79,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 71.01,
+            "power_w": 299.93,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 72.01,
+            "power_w": 299.4,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 73.01,
+            "power_w": 300.52,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 74.01,
+            "power_w": 299.14,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 75.01,
+            "power_w": 300.82,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 76.01,
+            "power_w": 299.76,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 77.01,
+            "power_w": 299.9,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 78.01,
+            "power_w": 299.83,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 79.01,
+            "power_w": 299.97,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 80.01,
+            "power_w": 300.03,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 81.01,
+            "power_w": 299.57,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 82.01,
+            "power_w": 299.96,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 83.01,
+            "power_w": 299.88,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 84.01,
+            "power_w": 300.15,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 85.01,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 86.01,
+            "power_w": 301.01,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 87.01,
+            "power_w": 299.96,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 88.01,
+            "power_w": 299.87,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 89.01,
+            "power_w": 299.84,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 90.01,
+            "power_w": 299.93,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1837.0
+          },
+          {
+            "t_s": 91.01,
+            "power_w": 300.05,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 92.01,
+            "power_w": 300.81,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1837.0
+          },
+          {
+            "t_s": 93.01,
+            "power_w": 300.03,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 94.01,
+            "power_w": 299.13,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 95.01,
+            "power_w": 300.01,
+            "temp_c": 88.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 96.01,
+            "power_w": 299.39,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 97.01,
+            "power_w": 300.88,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1837.0
+          },
+          {
+            "t_s": 98.01,
+            "power_w": 299.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 99.01,
+            "power_w": 298.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 100.01,
+            "power_w": 300.0,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 101.01,
+            "power_w": 299.39,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 102.01,
+            "power_w": 300.61,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 103.01,
+            "power_w": 299.73,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 104.01,
+            "power_w": 300.22,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 105.01,
+            "power_w": 299.3,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 106.01,
+            "power_w": 300.67,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 107.01,
+            "power_w": 299.66,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 108.01,
+            "power_w": 299.94,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 109.01,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 110.01,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 111.01,
+            "power_w": 300.02,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 112.01,
+            "power_w": 298.9,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 113.01,
+            "power_w": 299.92,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 114.01,
+            "power_w": 300.06,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 115.01,
+            "power_w": 300.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1837.0
+          },
+          {
+            "t_s": 116.01,
+            "power_w": 300.03,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 117.01,
+            "power_w": 298.94,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 118.01,
+            "power_w": 299.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 119.01,
+            "power_w": 299.81,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 120.01,
+            "power_w": 299.95,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 121.01,
+            "power_w": 298.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 122.01,
+            "power_w": 300.02,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 123.01,
+            "power_w": 299.34,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 124.01,
+            "power_w": 299.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 125.01,
+            "power_w": 299.87,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 126.01,
+            "power_w": 300.21,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 127.01,
+            "power_w": 300.0,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 128.01,
+            "power_w": 299.97,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1837.0
+          },
+          {
+            "t_s": 129.01,
+            "power_w": 299.91,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1837.0
+          },
+          {
+            "t_s": 130.01,
+            "power_w": 299.77,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 131.01,
+            "power_w": 300.24,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 132.01,
+            "power_w": 300.0,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 133.01,
+            "power_w": 300.86,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 134.01,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 135.01,
+            "power_w": 299.86,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 136.01,
+            "power_w": 300.0,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 137.01,
+            "power_w": 300.14,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 138.01,
+            "power_w": 300.08,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 139.01,
+            "power_w": 299.1,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 140.01,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 141.01,
+            "power_w": 299.62,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 142.01,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 143.01,
+            "power_w": 300.04,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 144.01,
+            "power_w": 301.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 145.01,
+            "power_w": 300.61,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 146.01,
+            "power_w": 299.69,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 147.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 148.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 149.01,
+            "power_w": 300.0,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 150.01,
+            "power_w": 299.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 151.01,
+            "power_w": 299.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 152.01,
+            "power_w": 300.05,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 153.01,
+            "power_w": 299.81,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 154.01,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 155.01,
+            "power_w": 299.06,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 156.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 157.01,
+            "power_w": 299.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 158.01,
+            "power_w": 300.33,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 159.01,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 160.01,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 161.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 162.01,
+            "power_w": 299.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 163.01,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 164.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 165.01,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 166.01,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 167.01,
+            "power_w": 299.7,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 168.01,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 169.01,
+            "power_w": 298.88,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 170.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 171.01,
+            "power_w": 299.38,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 172.01,
+            "power_w": 300.63,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 173.01,
+            "power_w": 299.82,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 174.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 175.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 176.01,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 177.01,
+            "power_w": 300.45,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 178.01,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 179.01,
+            "power_w": 300.67,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 180.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 181.01,
+            "power_w": 299.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 182.01,
+            "power_w": 300.85,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 183.01,
+            "power_w": 299.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 184.01,
+            "power_w": 300.13,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 185.01,
+            "power_w": 299.16,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 186.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 187.01,
+            "power_w": 299.73,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 188.01,
+            "power_w": 300.4,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 189.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 190.01,
+            "power_w": 300.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 191.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 192.01,
+            "power_w": 299.8,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 193.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 194.01,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 195.01,
+            "power_w": 299.82,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 196.01,
+            "power_w": 301.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 197.01,
+            "power_w": 299.76,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 198.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 199.01,
+            "power_w": 299.84,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 200.01,
+            "power_w": 300.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 201.02,
+            "power_w": 299.58,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 202.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 203.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 204.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 205.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 206.02,
+            "power_w": 298.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 207.02,
+            "power_w": 300.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 208.02,
+            "power_w": 299.71,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 209.02,
+            "power_w": 300.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 210.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 211.02,
+            "power_w": 299.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 212.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 213.02,
+            "power_w": 299.57,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 214.02,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 215.02,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 216.02,
+            "power_w": 299.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 217.02,
+            "power_w": 299.84,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 218.02,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 219.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 220.02,
+            "power_w": 299.83,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 221.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 222.02,
+            "power_w": 299.36,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 223.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 224.02,
+            "power_w": 299.81,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 225.02,
+            "power_w": 299.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 226.02,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 227.02,
+            "power_w": 299.64,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 228.02,
+            "power_w": 300.38,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 229.02,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 230.02,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 231.02,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 232.02,
+            "power_w": 299.8,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 233.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 234.02,
+            "power_w": 300.19,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 235.02,
+            "power_w": 300.64,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 236.02,
+            "power_w": 299.79,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 237.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 238.02,
+            "power_w": 299.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 239.02,
+            "power_w": 300.27,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 240.02,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 241.02,
+            "power_w": 299.36,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 242.02,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 243.02,
+            "power_w": 300.02,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 244.02,
+            "power_w": 300.52,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 245.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 246.02,
+            "power_w": 299.83,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 247.02,
+            "power_w": 300.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 248.02,
+            "power_w": 299.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 249.02,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 250.02,
+            "power_w": 299.8,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 251.02,
+            "power_w": 300.73,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 252.02,
+            "power_w": 299.56,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 253.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 254.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 255.02,
+            "power_w": 300.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 256.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 257.02,
+            "power_w": 299.83,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 258.02,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 259.02,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 260.02,
+            "power_w": 299.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 261.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 262.02,
+            "power_w": 299.74,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 263.02,
+            "power_w": 300.6,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 264.02,
+            "power_w": 299.76,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 265.02,
+            "power_w": 300.84,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 266.02,
+            "power_w": 299.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 267.02,
+            "power_w": 300.36,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 268.02,
+            "power_w": 300.09,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 269.02,
+            "power_w": 301.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 270.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 271.02,
+            "power_w": 299.76,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 272.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 273.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 274.02,
+            "power_w": 299.84,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 275.02,
+            "power_w": 301.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 276.02,
+            "power_w": 299.83,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 277.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 278.02,
+            "power_w": 299.86,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 279.02,
+            "power_w": 300.82,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 280.02,
+            "power_w": 299.81,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 281.02,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 282.02,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 283.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 284.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 285.02,
+            "power_w": 299.74,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 286.02,
+            "power_w": 300.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 287.02,
+            "power_w": 299.8,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 288.02,
+            "power_w": 298.85,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 289.02,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 290.02,
+            "power_w": 299.35,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 291.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 292.02,
+            "power_w": 299.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 293.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 294.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 295.02,
+            "power_w": 299.9,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 296.02,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 297.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 298.02,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1845.0
+          },
+          {
+            "t_s": 299.02,
+            "power_w": 299.73,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 300.02,
+            "power_w": 300.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 301.02,
+            "power_w": 299.58,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 302.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 303.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 304.02,
+            "power_w": 299.75,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 305.02,
+            "power_w": 300.68,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 306.02,
+            "power_w": 299.81,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 307.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 308.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 309.02,
+            "power_w": 299.22,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 310.02,
+            "power_w": 300.75,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 311.02,
+            "power_w": 300.59,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 312.02,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 313.02,
+            "power_w": 299.13,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 314.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 315.02,
+            "power_w": 299.61,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 316.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 317.02,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 318.02,
+            "power_w": 300.51,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1852.0
+          },
+          {
+            "t_s": 319.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 320.02,
+            "power_w": 299.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 321.02,
+            "power_w": 300.27,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 322.02,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 323.02,
+            "power_w": 300.23,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 324.02,
+            "power_w": 300.63,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 325.02,
+            "power_w": 299.81,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1860.0
+          },
+          {
+            "t_s": 326.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 327.02,
+            "power_w": 283.2,
+            "temp_c": 81.0,
+            "sm_clock_mhz": 1867.0
+          }
+        ]
+      },
+      {
+        "curve": "ed448",
+        "engine": "ed448_1t_karatsuba",
+        "geometry": "b384_k4_c1_m16",
+        "regs_per_thread": 165,
+        "local_bytes": 0,
+        "dynamic_smem_bytes": 28672,
+        "active_warps_per_sm": 12,
+        "n_walkers": 1155072,
+        "l2_state_mib": 189.47,
+        "total_steps": 494080,
+        "total_ops": 570697973760,
+        "elapsed_s": 320.0059,
+        "gits": 1.783398,
+        "mean_power_w": 299.09,
+        "mean_sm_clock_mhz": 1671.6,
+        "mean_temp_c": 85.9,
+        "efficiency_mits_per_w": 5.9628,
+        "dp_emitted": 135811,
+        "dp_overflow": 0,
+        "inline_memcmp_passed": 64,
+        "inline_memcmp_checked": 64,
+        "nvml_1hz_series": [
+          {
+            "t_s": 0.0,
+            "power_w": 105.02,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 2280.0
+          },
+          {
+            "t_s": 1.0,
+            "power_w": 210.77,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1867.0
+          },
+          {
+            "t_s": 2.0,
+            "power_w": 301.13,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 3.0,
+            "power_w": 299.99,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 4.0,
+            "power_w": 299.86,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 5.0,
+            "power_w": 299.98,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 6.0,
+            "power_w": 300.14,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 7.0,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 8.0,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 9.0,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 10.0,
+            "power_w": 301.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 11.0,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 12.0,
+            "power_w": 300.13,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 13.0,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 14.0,
+            "power_w": 299.88,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 15.0,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 16.0,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 17.0,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 18.0,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 19.0,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 20.0,
+            "power_w": 300.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 21.0,
+            "power_w": 300.27,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 22.0,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 23.0,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1687.0
+          },
+          {
+            "t_s": 24.0,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1687.0
+          },
+          {
+            "t_s": 25.0,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 26.0,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 27.0,
+            "power_w": 298.88,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 28.0,
+            "power_w": 298.83,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 29.0,
+            "power_w": 300.25,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 30.0,
+            "power_w": 300.12,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 31.0,
+            "power_w": 299.3,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 32.0,
+            "power_w": 300.76,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 33.0,
+            "power_w": 299.9,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 34.0,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 35.0,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 36.0,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 37.0,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 38.0,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 39.0,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 40.0,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 41.0,
+            "power_w": 300.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 42.0,
+            "power_w": 300.13,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 43.0,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1687.0
+          },
+          {
+            "t_s": 44.0,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1687.0
+          },
+          {
+            "t_s": 45.0,
+            "power_w": 300.71,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 46.0,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 47.0,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 48.0,
+            "power_w": 300.42,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 49.0,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 50.0,
+            "power_w": 300.07,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 51.0,
+            "power_w": 299.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 52.0,
+            "power_w": 299.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 53.0,
+            "power_w": 299.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 54.0,
+            "power_w": 300.21,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 55.0,
+            "power_w": 299.9,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 56.0,
+            "power_w": 299.32,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 57.0,
+            "power_w": 299.4,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 58.0,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 59.0,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 60.0,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 61.0,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 62.0,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 63.0,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 64.0,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 65.0,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 66.0,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 67.0,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 68.0,
+            "power_w": 301.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 69.0,
+            "power_w": 301.13,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 70.01,
+            "power_w": 301.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 71.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 72.01,
+            "power_w": 300.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1687.0
+          },
+          {
+            "t_s": 73.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1687.0
+          },
+          {
+            "t_s": 74.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 75.01,
+            "power_w": 300.11,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 76.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 77.01,
+            "power_w": 299.29,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 78.01,
+            "power_w": 299.55,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 79.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 80.01,
+            "power_w": 298.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 81.01,
+            "power_w": 299.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 82.01,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 83.01,
+            "power_w": 299.97,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 84.01,
+            "power_w": 300.0,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 85.01,
+            "power_w": 300.03,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 86.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 87.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 88.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 89.01,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 90.01,
+            "power_w": 299.49,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 91.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 92.01,
+            "power_w": 299.5,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 93.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 94.01,
+            "power_w": 300.17,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 95.01,
+            "power_w": 299.74,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 96.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 97.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 98.01,
+            "power_w": 299.81,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 99.01,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 100.01,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 101.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 102.01,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 103.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 104.01,
+            "power_w": 300.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 105.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 106.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 107.01,
+            "power_w": 300.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 108.01,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 109.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 110.01,
+            "power_w": 300.59,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 111.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 112.01,
+            "power_w": 300.67,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 113.01,
+            "power_w": 300.5,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 114.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 115.01,
+            "power_w": 298.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 116.01,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 117.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 118.01,
+            "power_w": 298.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 119.01,
+            "power_w": 299.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 120.01,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 121.01,
+            "power_w": 299.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 122.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 123.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 124.01,
+            "power_w": 299.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 125.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 126.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 127.01,
+            "power_w": 299.86,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 128.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 129.01,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 130.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 131.01,
+            "power_w": 299.61,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 132.01,
+            "power_w": 300.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 133.01,
+            "power_w": 299.73,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 134.01,
+            "power_w": 299.74,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 135.01,
+            "power_w": 300.01,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 136.01,
+            "power_w": 299.93,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1687.0
+          },
+          {
+            "t_s": 137.01,
+            "power_w": 300.61,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1687.0
+          },
+          {
+            "t_s": 138.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 139.01,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 140.01,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 141.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 142.01,
+            "power_w": 300.09,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 143.01,
+            "power_w": 300.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 144.01,
+            "power_w": 300.11,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 145.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 146.01,
+            "power_w": 300.82,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 147.01,
+            "power_w": 300.68,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 148.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 149.01,
+            "power_w": 300.71,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 150.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 151.01,
+            "power_w": 300.48,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 152.01,
+            "power_w": 300.41,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 153.01,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 154.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 155.01,
+            "power_w": 299.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 156.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 157.01,
+            "power_w": 300.11,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 158.01,
+            "power_w": 299.83,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 159.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 160.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 161.01,
+            "power_w": 299.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 162.01,
+            "power_w": 299.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 163.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 164.01,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 165.01,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 166.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 167.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 168.01,
+            "power_w": 300.11,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 169.01,
+            "power_w": 299.7,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 170.01,
+            "power_w": 299.73,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 171.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 172.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 173.01,
+            "power_w": 299.85,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 174.01,
+            "power_w": 300.14,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 175.01,
+            "power_w": 300.9,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 176.01,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 177.01,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 178.01,
+            "power_w": 300.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 179.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 180.01,
+            "power_w": 300.07,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 181.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 182.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 183.01,
+            "power_w": 300.09,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 184.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 185.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 186.01,
+            "power_w": 300.66,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 187.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 188.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 189.01,
+            "power_w": 300.67,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 190.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 191.01,
+            "power_w": 300.55,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 192.01,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 193.01,
+            "power_w": 299.5,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 194.01,
+            "power_w": 299.44,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 195.01,
+            "power_w": 299.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 196.01,
+            "power_w": 298.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 197.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 198.01,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 199.01,
+            "power_w": 298.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 200.01,
+            "power_w": 300.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 201.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 202.01,
+            "power_w": 300.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 203.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 204.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 205.01,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 206.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 207.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 208.01,
+            "power_w": 299.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 209.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 210.02,
+            "power_w": 299.27,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 211.02,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 212.02,
+            "power_w": 300.09,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 213.02,
+            "power_w": 299.5,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 214.02,
+            "power_w": 299.47,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 215.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 216.02,
+            "power_w": 299.5,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 217.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 218.02,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 219.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 220.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 221.02,
+            "power_w": 300.0,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 222.02,
+            "power_w": 300.03,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 223.02,
+            "power_w": 300.0,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 224.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 225.02,
+            "power_w": 300.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 226.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 227.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 228.02,
+            "power_w": 301.14,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 229.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 230.02,
+            "power_w": 301.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 231.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 232.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 233.02,
+            "power_w": 300.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 234.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 235.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 236.02,
+            "power_w": 300.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 237.02,
+            "power_w": 300.09,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 238.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 239.02,
+            "power_w": 300.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 240.02,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 241.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 242.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 243.02,
+            "power_w": 300.39,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 244.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 245.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 246.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 247.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 248.02,
+            "power_w": 300.21,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 249.02,
+            "power_w": 300.07,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 250.02,
+            "power_w": 299.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 251.02,
+            "power_w": 299.07,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 252.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 253.02,
+            "power_w": 299.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 254.02,
+            "power_w": 299.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 255.02,
+            "power_w": 300.15,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 256.02,
+            "power_w": 299.26,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 257.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 258.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 259.02,
+            "power_w": 299.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 260.02,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 261.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 262.02,
+            "power_w": 299.9,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 263.02,
+            "power_w": 299.9,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 264.02,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 265.02,
+            "power_w": 299.69,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 266.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 267.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 268.02,
+            "power_w": 299.72,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 269.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 270.02,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 271.02,
+            "power_w": 300.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 272.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 273.02,
+            "power_w": 300.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 274.02,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 275.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 276.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 277.02,
+            "power_w": 300.1,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 278.02,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 279.02,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 280.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 281.02,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1650.0
+          },
+          {
+            "t_s": 282.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 283.02,
+            "power_w": 300.86,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 284.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 285.02,
+            "power_w": 300.68,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 286.02,
+            "power_w": 300.71,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 287.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 288.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 289.02,
+            "power_w": 300.48,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 290.02,
+            "power_w": 299.73,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 291.02,
+            "power_w": 299.43,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 292.02,
+            "power_w": 299.47,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 293.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 294.02,
+            "power_w": 298.88,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 295.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 296.02,
+            "power_w": 298.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 297.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 298.02,
+            "power_w": 300.16,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 299.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 300.02,
+            "power_w": 300.08,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 301.02,
+            "power_w": 300.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 302.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 303.02,
+            "power_w": 300.09,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 304.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 305.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 306.02,
+            "power_w": 300.71,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 307.02,
+            "power_w": 300.53,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 308.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1680.0
+          },
+          {
+            "t_s": 309.02,
+            "power_w": 300.38,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 310.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1672.0
+          },
+          {
+            "t_s": 311.02,
+            "power_w": 298.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1665.0
+          },
+          {
+            "t_s": 312.02,
+            "power_w": 300.12,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 313.02,
+            "power_w": 299.09,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 314.02,
+            "power_w": 299.94,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 315.02,
+            "power_w": 298.97,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 316.02,
+            "power_w": 300.16,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 317.02,
+            "power_w": 300.11,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 318.02,
+            "power_w": 299.21,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 319.02,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 320.02,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          }
+        ]
+      },
+      {
+        "curve": "bls12_381",
+        "engine": "bls381_1t_cios_w4_z6",
+        "geometry": "b384_k4_c1_m16",
+        "regs_per_thread": 155,
+        "local_bytes": 0,
+        "dynamic_smem_bytes": 73728,
+        "active_warps_per_sm": 12,
+        "n_walkers": 1155072,
+        "l2_state_mib": 163.03,
+        "total_steps": 289280,
+        "total_ops": 334139228160,
+        "elapsed_s": 314.8726,
+        "gits": 1.061189,
+        "mean_power_w": 299.81,
+        "mean_sm_clock_mhz": 1728.1,
+        "mean_temp_c": 86.1,
+        "efficiency_mits_per_w": 3.5395,
+        "dp_emitted": 79572,
+        "dp_overflow": 0,
+        "inline_memcmp_passed": 64,
+        "inline_memcmp_checked": 64,
+        "nvml_1hz_series": [
+          {
+            "t_s": 0.0,
+            "power_w": 290.68,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1950.0
+          },
+          {
+            "t_s": 1.0,
+            "power_w": 307.14,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1950.0
+          },
+          {
+            "t_s": 2.0,
+            "power_w": 300.04,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 3.0,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 4.0,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 5.0,
+            "power_w": 299.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 6.0,
+            "power_w": 297.96,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 7.0,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 8.0,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 9.0,
+            "power_w": 299.97,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 10.0,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 11.0,
+            "power_w": 300.0,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 12.0,
+            "power_w": 297.58,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 13.0,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 14.0,
+            "power_w": 299.95,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 15.0,
+            "power_w": 300.21,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 16.0,
+            "power_w": 298.89,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 17.0,
+            "power_w": 301.2,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 18.0,
+            "power_w": 300.0,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 19.0,
+            "power_w": 299.95,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 20.0,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 21.0,
+            "power_w": 300.1,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 22.0,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 23.0,
+            "power_w": 299.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 24.0,
+            "power_w": 299.95,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 25.0,
+            "power_w": 300.04,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 26.0,
+            "power_w": 300.02,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 27.0,
+            "power_w": 297.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 28.0,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 29.0,
+            "power_w": 300.03,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 30.0,
+            "power_w": 299.77,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 31.0,
+            "power_w": 300.22,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 32.0,
+            "power_w": 297.69,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 33.0,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 34.0,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 35.0,
+            "power_w": 299.86,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 36.0,
+            "power_w": 300.14,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 37.0,
+            "power_w": 297.53,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 38.0,
+            "power_w": 299.93,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 39.0,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 40.0,
+            "power_w": 299.99,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 41.0,
+            "power_w": 300.19,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 42.0,
+            "power_w": 298.94,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 43.0,
+            "power_w": 301.04,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 44.0,
+            "power_w": 299.97,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 45.0,
+            "power_w": 299.95,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 46.0,
+            "power_w": 299.95,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 47.0,
+            "power_w": 299.12,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 48.0,
+            "power_w": 299.97,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 49.0,
+            "power_w": 299.97,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 50.0,
+            "power_w": 299.71,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 51.0,
+            "power_w": 299.74,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 52.0,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 53.0,
+            "power_w": 299.97,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 54.0,
+            "power_w": 299.96,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 55.0,
+            "power_w": 299.93,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 56.0,
+            "power_w": 300.06,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 57.0,
+            "power_w": 297.78,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 58.0,
+            "power_w": 299.97,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 59.0,
+            "power_w": 299.98,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 60.0,
+            "power_w": 299.56,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1792.0
+          },
+          {
+            "t_s": 61.0,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1792.0
+          },
+          {
+            "t_s": 62.0,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 63.0,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 64.0,
+            "power_w": 299.9,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 65.0,
+            "power_w": 300.01,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1747.0
+          },
+          {
+            "t_s": 66.0,
+            "power_w": 301.7,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 67.0,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 68.0,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 69.0,
+            "power_w": 299.85,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 70.0,
+            "power_w": 300.04,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 71.0,
+            "power_w": 297.91,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 72.0,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 73.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 74.01,
+            "power_w": 299.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 75.01,
+            "power_w": 300.0,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 76.01,
+            "power_w": 297.8,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 77.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 78.01,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 79.01,
+            "power_w": 299.84,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 80.01,
+            "power_w": 300.21,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 81.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 82.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 83.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 84.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 85.01,
+            "power_w": 298.88,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 86.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 87.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 88.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 89.01,
+            "power_w": 300.02,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 90.01,
+            "power_w": 299.14,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1695.0
+          },
+          {
+            "t_s": 91.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 92.01,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 93.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 94.01,
+            "power_w": 299.79,
+            "temp_c": 87.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 95.01,
+            "power_w": 299.63,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 96.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 97.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 98.01,
+            "power_w": 299.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 99.01,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 100.01,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 101.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 102.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 103.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 104.01,
+            "power_w": 299.68,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 105.01,
+            "power_w": 300.52,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 106.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 107.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 108.01,
+            "power_w": 299.86,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 109.01,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1747.0
+          },
+          {
+            "t_s": 110.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1747.0
+          },
+          {
+            "t_s": 111.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 112.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 113.01,
+            "power_w": 299.88,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 114.01,
+            "power_w": 299.64,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 115.01,
+            "power_w": 301.3,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 116.01,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 117.01,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 118.01,
+            "power_w": 299.85,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 119.01,
+            "power_w": 298.53,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 120.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 121.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 122.01,
+            "power_w": 299.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 123.01,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 124.01,
+            "power_w": 299.68,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 125.01,
+            "power_w": 300.62,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 126.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 127.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 128.01,
+            "power_w": 300.04,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 129.01,
+            "power_w": 299.52,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 130.01,
+            "power_w": 300.72,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 131.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 132.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 133.01,
+            "power_w": 299.9,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 134.01,
+            "power_w": 301.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 135.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 136.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 137.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 138.01,
+            "power_w": 299.69,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 139.01,
+            "power_w": 297.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 140.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 141.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 142.01,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 143.01,
+            "power_w": 300.05,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1747.0
+          },
+          {
+            "t_s": 144.01,
+            "power_w": 297.47,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 145.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 146.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 147.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 148.01,
+            "power_w": 297.96,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 149.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 150.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 151.01,
+            "power_w": 299.96,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 152.01,
+            "power_w": 299.48,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 153.01,
+            "power_w": 300.5,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 154.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 155.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 156.01,
+            "power_w": 299.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 157.01,
+            "power_w": 300.02,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 158.01,
+            "power_w": 297.56,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 159.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 160.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 161.01,
+            "power_w": 299.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 162.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 163.01,
+            "power_w": 298.67,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 164.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 165.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 166.01,
+            "power_w": 299.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 167.01,
+            "power_w": 298.42,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 168.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 169.01,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 170.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 171.01,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 172.01,
+            "power_w": 297.93,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 173.01,
+            "power_w": 300.5,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 174.01,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 175.01,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 176.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 177.01,
+            "power_w": 299.2,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 178.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 179.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 180.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 181.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 182.01,
+            "power_w": 299.26,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 183.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 184.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 185.01,
+            "power_w": 299.72,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 186.01,
+            "power_w": 299.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 187.01,
+            "power_w": 299.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 188.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 189.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 190.01,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 191.01,
+            "power_w": 300.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1747.0
+          },
+          {
+            "t_s": 192.01,
+            "power_w": 297.67,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 193.01,
+            "power_w": 302.32,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 194.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1747.0
+          },
+          {
+            "t_s": 195.01,
+            "power_w": 299.89,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 196.01,
+            "power_w": 300.15,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 197.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 198.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 199.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 200.01,
+            "power_w": 299.85,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 201.01,
+            "power_w": 296.21,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 202.01,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 203.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 204.01,
+            "power_w": 299.9,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 205.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 206.01,
+            "power_w": 298.73,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 207.01,
+            "power_w": 301.42,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 208.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 209.01,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 210.01,
+            "power_w": 300.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 211.01,
+            "power_w": 298.35,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 212.01,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 213.01,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 214.01,
+            "power_w": 299.67,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 215.01,
+            "power_w": 299.68,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 216.01,
+            "power_w": 300.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 217.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 218.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 219.01,
+            "power_w": 299.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 220.01,
+            "power_w": 299.09,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 221.01,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 222.01,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 223.01,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 224.02,
+            "power_w": 299.78,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 225.02,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 226.02,
+            "power_w": 302.06,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 227.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 228.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 229.02,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 230.02,
+            "power_w": 299.58,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 231.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 232.02,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 233.02,
+            "power_w": 299.87,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 234.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 235.02,
+            "power_w": 297.72,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 236.02,
+            "power_w": 302.29,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 237.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 238.02,
+            "power_w": 299.82,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 239.02,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 240.02,
+            "power_w": 298.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 241.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 242.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 243.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 244.02,
+            "power_w": 299.88,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 245.02,
+            "power_w": 299.63,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 246.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 247.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 248.02,
+            "power_w": 299.72,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 249.02,
+            "power_w": 299.53,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 250.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 251.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 252.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 253.02,
+            "power_w": 299.71,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 254.02,
+            "power_w": 299.63,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 255.02,
+            "power_w": 300.86,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 256.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 257.02,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1747.0
+          },
+          {
+            "t_s": 258.02,
+            "power_w": 299.79,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 259.02,
+            "power_w": 300.17,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 260.02,
+            "power_w": 298.03,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 261.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 262.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 263.02,
+            "power_w": 299.77,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 264.02,
+            "power_w": 299.92,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 265.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 266.02,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 267.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 268.02,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1747.0
+          },
+          {
+            "t_s": 269.02,
+            "power_w": 299.45,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 270.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 271.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1732.0
+          },
+          {
+            "t_s": 272.02,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 273.02,
+            "power_w": 299.73,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 274.02,
+            "power_w": 299.52,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 275.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 276.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 277.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 278.02,
+            "power_w": 300.0,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 279.02,
+            "power_w": 298.74,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1762.0
+          },
+          {
+            "t_s": 280.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 281.02,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 282.02,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 283.02,
+            "power_w": 299.99,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 284.02,
+            "power_w": 300.22,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 285.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1642.0
+          },
+          {
+            "t_s": 286.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 287.02,
+            "power_w": 299.8,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 288.02,
+            "power_w": 298.67,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 289.02,
+            "power_w": 300.01,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 290.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 291.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 292.02,
+            "power_w": 299.91,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1777.0
+          },
+          {
+            "t_s": 293.02,
+            "power_w": 299.88,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1725.0
+          },
+          {
+            "t_s": 294.02,
+            "power_w": 300.61,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 295.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 296.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 297.02,
+            "power_w": 299.74,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 298.02,
+            "power_w": 297.06,
+            "temp_c": 85.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 299.02,
+            "power_w": 299.96,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1657.0
+          },
+          {
+            "t_s": 300.02,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1830.0
+          },
+          {
+            "t_s": 301.02,
+            "power_w": 300.13,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1830.0
+          },
+          {
+            "t_s": 302.02,
+            "power_w": 299.17,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 303.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 304.02,
+            "power_w": 299.95,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 305.02,
+            "power_w": 299.97,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1717.0
+          },
+          {
+            "t_s": 306.02,
+            "power_w": 299.8,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1755.0
+          },
+          {
+            "t_s": 307.02,
+            "power_w": 300.13,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 308.02,
+            "power_w": 302.18,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1740.0
+          },
+          {
+            "t_s": 309.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 310.02,
+            "power_w": 299.98,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1710.0
+          },
+          {
+            "t_s": 311.02,
+            "power_w": 299.94,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 312.02,
+            "power_w": 299.66,
+            "temp_c": 84.0,
+            "sm_clock_mhz": 1770.0
+          },
+          {
+            "t_s": 313.02,
+            "power_w": 300.56,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 314.02,
+            "power_w": 299.93,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1702.0
+          },
+          {
+            "t_s": 315.02,
+            "power_w": 299.78,
+            "temp_c": 86.0,
+            "sm_clock_mhz": 1770.0
+          }
+        ]
+      }
+    ]
+  },
+  "p384_prod": {
+    "curve": "nist_p384",
+    "engine": "p384_1t_solinas",
+    "geometry": "b512_k2_c1_m12",
+    "regs_per_thread": 128,
+    "local_bytes": 0,
+    "dynamic_smem_bytes": 43008,
+    "active_warps_per_sm": 16,
+    "n_walkers": 1155072,
+    "l2_state_mib": 163.03,
+    "total_steps": 596480,
+    "total_ops": 688977346560,
+    "elapsed_s": 326.0464,
+    "gits": 2.113126,
+    "mean_power_w": 299.5,
+    "mean_sm_clock_mhz": 1860.0,
+    "mean_temp_c": 85.9,
+    "efficiency_mits_per_w": 7.0555,
+    "dp_emitted": 164211,
+    "dp_overflow": 0,
+    "inline_memcmp_passed": 64,
+    "inline_memcmp_checked": 64,
+    "nvml_1hz_series": [
+      {
+        "t_s": 0.0,
+        "power_w": 210.83,
+        "temp_c": 76.0,
+        "sm_clock_mhz": 2220.0
+      },
+      {
+        "t_s": 1.0,
+        "power_w": 241.79,
+        "temp_c": 79.0,
+        "sm_clock_mhz": 2040.0
+      },
+      {
+        "t_s": 2.0,
+        "power_w": 303.28,
+        "temp_c": 79.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 3.0,
+        "power_w": 299.9,
+        "temp_c": 80.0,
+        "sm_clock_mhz": 1897.0
+      },
+      {
+        "t_s": 4.0,
+        "power_w": 300.1,
+        "temp_c": 80.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 5.0,
+        "power_w": 299.5,
+        "temp_c": 80.0,
+        "sm_clock_mhz": 1890.0
+      },
+      {
+        "t_s": 6.0,
+        "power_w": 300.01,
+        "temp_c": 80.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 7.0,
+        "power_w": 300.03,
+        "temp_c": 81.0,
+        "sm_clock_mhz": 1890.0
+      },
+      {
+        "t_s": 8.0,
+        "power_w": 299.19,
+        "temp_c": 81.0,
+        "sm_clock_mhz": 1890.0
+      },
+      {
+        "t_s": 9.0,
+        "power_w": 300.09,
+        "temp_c": 81.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 10.0,
+        "power_w": 299.5,
+        "temp_c": 81.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 11.0,
+        "power_w": 299.94,
+        "temp_c": 81.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 12.0,
+        "power_w": 300.04,
+        "temp_c": 82.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 13.0,
+        "power_w": 299.97,
+        "temp_c": 82.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 14.0,
+        "power_w": 299.93,
+        "temp_c": 82.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 15.0,
+        "power_w": 301.18,
+        "temp_c": 82.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 16.0,
+        "power_w": 299.71,
+        "temp_c": 82.0,
+        "sm_clock_mhz": 1882.0
+      },
+      {
+        "t_s": 17.0,
+        "power_w": 299.99,
+        "temp_c": 82.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 18.0,
+        "power_w": 299.93,
+        "temp_c": 83.0,
+        "sm_clock_mhz": 1882.0
+      },
+      {
+        "t_s": 19.0,
+        "power_w": 299.98,
+        "temp_c": 83.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 20.0,
+        "power_w": 300.75,
+        "temp_c": 83.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 21.0,
+        "power_w": 300.02,
+        "temp_c": 83.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 22.0,
+        "power_w": 300.04,
+        "temp_c": 83.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 23.0,
+        "power_w": 300.0,
+        "temp_c": 83.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 24.0,
+        "power_w": 299.93,
+        "temp_c": 83.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 25.0,
+        "power_w": 300.08,
+        "temp_c": 83.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 26.0,
+        "power_w": 300.05,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 27.0,
+        "power_w": 299.98,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 28.0,
+        "power_w": 299.94,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 29.0,
+        "power_w": 300.6,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 30.0,
+        "power_w": 299.96,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 31.0,
+        "power_w": 299.85,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 32.0,
+        "power_w": 299.73,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 33.0,
+        "power_w": 300.0,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 34.0,
+        "power_w": 300.03,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 35.0,
+        "power_w": 300.99,
+        "temp_c": 84.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 36.0,
+        "power_w": 299.91,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 37.0,
+        "power_w": 299.82,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 38.0,
+        "power_w": 300.63,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 39.0,
+        "power_w": 299.78,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 40.0,
+        "power_w": 300.61,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1875.0
+      },
+      {
+        "t_s": 41.0,
+        "power_w": 299.83,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 42.0,
+        "power_w": 300.18,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 43.0,
+        "power_w": 299.95,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 44.0,
+        "power_w": 299.84,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 45.0,
+        "power_w": 300.77,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 46.0,
+        "power_w": 299.84,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 47.0,
+        "power_w": 299.91,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 48.0,
+        "power_w": 300.79,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 49.0,
+        "power_w": 299.8,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 50.0,
+        "power_w": 300.42,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 51.0,
+        "power_w": 300.06,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1837.0
+      },
+      {
+        "t_s": 52.0,
+        "power_w": 300.13,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 53.0,
+        "power_w": 300.08,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 54.0,
+        "power_w": 299.25,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 55.0,
+        "power_w": 299.95,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 56.0,
+        "power_w": 298.94,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 57.0,
+        "power_w": 299.98,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 58.0,
+        "power_w": 299.33,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 59.0,
+        "power_w": 299.98,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 60.0,
+        "power_w": 299.79,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 61.0,
+        "power_w": 300.24,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 62.0,
+        "power_w": 300.01,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 63.0,
+        "power_w": 300.85,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 64.0,
+        "power_w": 299.87,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 65.0,
+        "power_w": 299.85,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 66.01,
+        "power_w": 299.93,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 67.01,
+        "power_w": 300.08,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 68.01,
+        "power_w": 300.43,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 69.01,
+        "power_w": 300.01,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 70.01,
+        "power_w": 299.79,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 71.01,
+        "power_w": 299.93,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 72.01,
+        "power_w": 299.4,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 73.01,
+        "power_w": 300.52,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 74.01,
+        "power_w": 299.14,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 75.01,
+        "power_w": 300.82,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 76.01,
+        "power_w": 299.76,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 77.01,
+        "power_w": 299.9,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 78.01,
+        "power_w": 299.83,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 79.01,
+        "power_w": 299.97,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 80.01,
+        "power_w": 300.03,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 81.01,
+        "power_w": 299.57,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 82.01,
+        "power_w": 299.96,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 83.01,
+        "power_w": 299.88,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 84.01,
+        "power_w": 300.15,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 85.01,
+        "power_w": 300.01,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 86.01,
+        "power_w": 301.01,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 87.01,
+        "power_w": 299.96,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 88.01,
+        "power_w": 299.87,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 89.01,
+        "power_w": 299.84,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 90.01,
+        "power_w": 299.93,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1837.0
+      },
+      {
+        "t_s": 91.01,
+        "power_w": 300.05,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 92.01,
+        "power_w": 300.81,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1837.0
+      },
+      {
+        "t_s": 93.01,
+        "power_w": 300.03,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 94.01,
+        "power_w": 299.13,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 95.01,
+        "power_w": 300.01,
+        "temp_c": 88.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 96.01,
+        "power_w": 299.39,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 97.01,
+        "power_w": 300.88,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1837.0
+      },
+      {
+        "t_s": 98.01,
+        "power_w": 299.96,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 99.01,
+        "power_w": 298.99,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 100.01,
+        "power_w": 300.0,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 101.01,
+        "power_w": 299.39,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 102.01,
+        "power_w": 300.61,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 103.01,
+        "power_w": 299.73,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 104.01,
+        "power_w": 300.22,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 105.01,
+        "power_w": 299.3,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 106.01,
+        "power_w": 300.67,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 107.01,
+        "power_w": 299.66,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 108.01,
+        "power_w": 299.94,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 109.01,
+        "power_w": 299.99,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 110.01,
+        "power_w": 300.01,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 111.01,
+        "power_w": 300.02,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 112.01,
+        "power_w": 298.9,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 113.01,
+        "power_w": 299.92,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 114.01,
+        "power_w": 300.06,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 115.01,
+        "power_w": 300.96,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1837.0
+      },
+      {
+        "t_s": 116.01,
+        "power_w": 300.03,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 117.01,
+        "power_w": 298.94,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 118.01,
+        "power_w": 299.96,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 119.01,
+        "power_w": 299.81,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 120.01,
+        "power_w": 299.95,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 121.01,
+        "power_w": 298.98,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 122.01,
+        "power_w": 300.02,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 123.01,
+        "power_w": 299.34,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 124.01,
+        "power_w": 299.96,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 125.01,
+        "power_w": 299.87,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 126.01,
+        "power_w": 300.21,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 127.01,
+        "power_w": 300.0,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 128.01,
+        "power_w": 299.97,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1837.0
+      },
+      {
+        "t_s": 129.01,
+        "power_w": 299.91,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1837.0
+      },
+      {
+        "t_s": 130.01,
+        "power_w": 299.77,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 131.01,
+        "power_w": 300.24,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 132.01,
+        "power_w": 300.0,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 133.01,
+        "power_w": 300.86,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 134.01,
+        "power_w": 299.99,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 135.01,
+        "power_w": 299.86,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 136.01,
+        "power_w": 300.0,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 137.01,
+        "power_w": 300.14,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 138.01,
+        "power_w": 300.08,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 139.01,
+        "power_w": 299.1,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 140.01,
+        "power_w": 299.98,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 141.01,
+        "power_w": 299.62,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 142.01,
+        "power_w": 299.98,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 143.01,
+        "power_w": 300.04,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 144.01,
+        "power_w": 301.06,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 145.01,
+        "power_w": 300.61,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 146.01,
+        "power_w": 299.69,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 147.01,
+        "power_w": 299.94,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 148.01,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 149.01,
+        "power_w": 300.0,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 150.01,
+        "power_w": 299.96,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 151.01,
+        "power_w": 299.12,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 152.01,
+        "power_w": 300.05,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 153.01,
+        "power_w": 299.81,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 154.01,
+        "power_w": 300.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 155.01,
+        "power_w": 299.06,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 156.01,
+        "power_w": 299.97,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 157.01,
+        "power_w": 299.87,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 158.01,
+        "power_w": 300.33,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 159.01,
+        "power_w": 300.01,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 160.01,
+        "power_w": 300.04,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 161.01,
+        "power_w": 299.97,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 162.01,
+        "power_w": 299.77,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 163.01,
+        "power_w": 299.92,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 164.01,
+        "power_w": 299.97,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 165.01,
+        "power_w": 300.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 166.01,
+        "power_w": 300.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 167.01,
+        "power_w": 299.7,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 168.01,
+        "power_w": 300.01,
+        "temp_c": 87.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 169.01,
+        "power_w": 298.88,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 170.01,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 171.01,
+        "power_w": 299.38,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 172.01,
+        "power_w": 300.63,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 173.01,
+        "power_w": 299.82,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 174.01,
+        "power_w": 299.99,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 175.01,
+        "power_w": 300.02,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 176.01,
+        "power_w": 300.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 177.01,
+        "power_w": 300.45,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 178.01,
+        "power_w": 300.04,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 179.01,
+        "power_w": 300.67,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 180.01,
+        "power_w": 299.94,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 181.01,
+        "power_w": 299.87,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 182.01,
+        "power_w": 300.85,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 183.01,
+        "power_w": 299.77,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 184.01,
+        "power_w": 300.13,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 185.01,
+        "power_w": 299.16,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 186.01,
+        "power_w": 299.98,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 187.01,
+        "power_w": 299.73,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 188.01,
+        "power_w": 300.4,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 189.01,
+        "power_w": 299.94,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 190.01,
+        "power_w": 300.97,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 191.01,
+        "power_w": 299.94,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 192.01,
+        "power_w": 299.8,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 193.01,
+        "power_w": 299.96,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 194.01,
+        "power_w": 300.05,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 195.01,
+        "power_w": 299.82,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 196.01,
+        "power_w": 301.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 197.01,
+        "power_w": 299.76,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 198.01,
+        "power_w": 299.94,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 199.01,
+        "power_w": 299.84,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 200.01,
+        "power_w": 300.87,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 201.02,
+        "power_w": 299.58,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 202.02,
+        "power_w": 299.96,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 203.02,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 204.02,
+        "power_w": 300.04,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 205.02,
+        "power_w": 300.04,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 206.02,
+        "power_w": 298.99,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 207.02,
+        "power_w": 300.91,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 208.02,
+        "power_w": 299.71,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 209.02,
+        "power_w": 300.93,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 210.02,
+        "power_w": 299.95,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 211.02,
+        "power_w": 299.08,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 212.02,
+        "power_w": 299.95,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 213.02,
+        "power_w": 299.57,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 214.02,
+        "power_w": 299.94,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 215.02,
+        "power_w": 300.03,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 216.02,
+        "power_w": 299.89,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 217.02,
+        "power_w": 299.84,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 218.02,
+        "power_w": 299.93,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 219.02,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 220.02,
+        "power_w": 299.83,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 221.02,
+        "power_w": 299.99,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 222.02,
+        "power_w": 299.36,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 223.02,
+        "power_w": 299.95,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 224.02,
+        "power_w": 299.81,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 225.02,
+        "power_w": 299.03,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 226.02,
+        "power_w": 300.02,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 227.02,
+        "power_w": 299.64,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 228.02,
+        "power_w": 300.38,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 229.02,
+        "power_w": 300.03,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 230.02,
+        "power_w": 300.05,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 231.02,
+        "power_w": 300.06,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 232.02,
+        "power_w": 299.8,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 233.02,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 234.02,
+        "power_w": 300.19,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 235.02,
+        "power_w": 300.64,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 236.02,
+        "power_w": 299.79,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 237.02,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 238.02,
+        "power_w": 299.77,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 239.02,
+        "power_w": 300.27,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 240.02,
+        "power_w": 300.03,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 241.02,
+        "power_w": 299.36,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 242.02,
+        "power_w": 299.94,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 243.02,
+        "power_w": 300.02,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 244.02,
+        "power_w": 300.52,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 245.02,
+        "power_w": 299.96,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 246.02,
+        "power_w": 299.83,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 247.02,
+        "power_w": 300.89,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 248.02,
+        "power_w": 299.77,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 249.02,
+        "power_w": 300.03,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 250.02,
+        "power_w": 299.8,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 251.02,
+        "power_w": 300.73,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 252.02,
+        "power_w": 299.56,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 253.02,
+        "power_w": 299.95,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 254.02,
+        "power_w": 299.95,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 255.02,
+        "power_w": 300.99,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 256.02,
+        "power_w": 299.98,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 257.02,
+        "power_w": 299.83,
+        "temp_c": 85.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 258.02,
+        "power_w": 299.92,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 259.02,
+        "power_w": 300.05,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 260.02,
+        "power_w": 299.79,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 261.02,
+        "power_w": 300.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 262.02,
+        "power_w": 299.74,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 263.02,
+        "power_w": 300.6,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 264.02,
+        "power_w": 299.76,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 265.02,
+        "power_w": 300.84,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 266.02,
+        "power_w": 299.79,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 267.02,
+        "power_w": 300.36,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 268.02,
+        "power_w": 300.09,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 269.02,
+        "power_w": 301.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 270.02,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 271.02,
+        "power_w": 299.76,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 272.02,
+        "power_w": 299.99,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 273.02,
+        "power_w": 300.04,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 274.02,
+        "power_w": 299.84,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 275.02,
+        "power_w": 301.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 276.02,
+        "power_w": 299.83,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 277.02,
+        "power_w": 299.96,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 278.02,
+        "power_w": 299.86,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 279.02,
+        "power_w": 300.82,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 280.02,
+        "power_w": 299.81,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 281.02,
+        "power_w": 299.94,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 282.02,
+        "power_w": 300.06,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 283.02,
+        "power_w": 300.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 284.02,
+        "power_w": 300.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 285.02,
+        "power_w": 299.74,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 286.02,
+        "power_w": 300.87,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 287.02,
+        "power_w": 299.8,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 288.02,
+        "power_w": 298.85,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 289.02,
+        "power_w": 300.03,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 290.02,
+        "power_w": 299.35,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 291.02,
+        "power_w": 299.99,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 292.02,
+        "power_w": 299.87,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 293.02,
+        "power_w": 299.98,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 294.02,
+        "power_w": 300.04,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 295.02,
+        "power_w": 299.9,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 296.02,
+        "power_w": 300.06,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 297.02,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 298.02,
+        "power_w": 300.03,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1845.0
+      },
+      {
+        "t_s": 299.02,
+        "power_w": 299.73,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 300.02,
+        "power_w": 300.89,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 301.02,
+        "power_w": 299.58,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 302.02,
+        "power_w": 299.99,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 303.02,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 304.02,
+        "power_w": 299.75,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 305.02,
+        "power_w": 300.68,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 306.02,
+        "power_w": 299.81,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 307.02,
+        "power_w": 300.04,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 308.02,
+        "power_w": 300.01,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 309.02,
+        "power_w": 299.22,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 310.02,
+        "power_w": 300.75,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 311.02,
+        "power_w": 300.59,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 312.02,
+        "power_w": 300.06,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 313.02,
+        "power_w": 299.13,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 314.02,
+        "power_w": 300.0,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 315.02,
+        "power_w": 299.61,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 316.02,
+        "power_w": 299.95,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 317.02,
+        "power_w": 300.02,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 318.02,
+        "power_w": 300.51,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1852.0
+      },
+      {
+        "t_s": 319.02,
+        "power_w": 300.04,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 320.02,
+        "power_w": 299.77,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 321.02,
+        "power_w": 300.27,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 322.02,
+        "power_w": 300.02,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 323.02,
+        "power_w": 300.23,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 324.02,
+        "power_w": 300.63,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 325.02,
+        "power_w": 299.81,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1860.0
+      },
+      {
+        "t_s": 326.02,
+        "power_w": 299.96,
+        "temp_c": 86.0,
+        "sm_clock_mhz": 1867.0
+      },
+      {
+        "t_s": 327.02,
+        "power_w": 283.2,
+        "temp_c": 81.0,
+        "sm_clock_mhz": 1867.0
+      }
+    ]
+  }
+}

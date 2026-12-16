@@ -1,0 +1,1850 @@
+-- The CXX compiler identification is GNU 14.4.1
+-- The CUDA compiler identification is NVIDIA 13.0.88 with host compiler GNU 14.4.1
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include;/usr/local/cuda/targets/x86_64-linux/include/cccl (found version "13.0.88")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- p384-ed448-subwarp-rho configured: CUDA archs=120, bmi2+adx=ON, march=native=OFF
+-- Configuring done (2.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /var/tmp/p384_stage78_rerun/build
+[1/12] Building CXX object CMakeFiles/bench_cpu_384_448.dir/src/cpu_baseline/bench_cpu_384_448.cpp.o
+[2/12] Linking CXX executable bench_cpu_384_448
+[3/12] Building CUDA object CMakeFiles/bench_fields_gpu.dir/src/kernels/bench_fields_gpu.cu.o
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z24k_bench_bls381_2t_inv_w5PKN12bls381_field5fe381EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_bls381_2t_inv_w5PKN12bls381_field5fe381EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 62 registers, used 0 barriers
+ptxas info    : Compile time = 92.254 ms
+ptxas info    : Compiling entry function '_Z24k_bench_bls381_2t_inv_w4PKN12bls381_field5fe381EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_bls381_2t_inv_w4PKN12bls381_field5fe381EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 62 registers, used 0 barriers
+ptxas info    : Compile time = 93.216 ms
+ptxas info    : Compiling entry function '_Z25k_bench_bls381_2t_sos_sqrPKN12bls381_field5fe381EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z25k_bench_bls381_2t_sos_sqrPKN12bls381_field5fe381EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 16.865 ms
+ptxas info    : Compiling entry function '_Z26k_bench_bls381_2t_cios_mulPKN12bls381_field5fe381ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z26k_bench_bls381_2t_cios_mulPKN12bls381_field5fe381ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 17.639 ms
+ptxas info    : Compiling entry function '_Z24k_bench_bls381_1t_inv_w5PKN12bls381_field5fe381EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_bls381_1t_inv_w5PKN12bls381_field5fe381EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers
+ptxas info    : Compile time = 107.350 ms
+ptxas info    : Compiling entry function '_Z24k_bench_bls381_1t_inv_w4PKN12bls381_field5fe381EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_bls381_1t_inv_w4PKN12bls381_field5fe381EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers
+ptxas info    : Compile time = 100.187 ms
+ptxas info    : Compiling entry function '_Z25k_bench_bls381_1t_sos_sqrPKN12bls381_field5fe381EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z25k_bench_bls381_1t_sos_sqrPKN12bls381_field5fe381EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 0 barriers
+ptxas info    : Compile time = 18.906 ms
+ptxas info    : Compiling entry function '_Z26k_bench_bls381_1t_cios_mulPKN12bls381_field5fe381ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z26k_bench_bls381_1t_cios_mulPKN12bls381_field5fe381ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 22.055 ms
+ptxas info    : Compiling entry function '_Z28k_bench_ed448_2t_mont224_invPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z28k_bench_ed448_2t_mont224_invPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers
+ptxas info    : Compile time = 492.196 ms
+ptxas info    : Compiling entry function '_Z28k_bench_ed448_2t_mont224_sqrPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z28k_bench_ed448_2t_mont224_sqrPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 11.733 ms
+ptxas info    : Compiling entry function '_Z28k_bench_ed448_2t_mont224_mulPKN11ed448_field5fe448ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z28k_bench_ed448_2t_mont224_mulPKN11ed448_field5fe448ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 0 barriers
+ptxas info    : Compile time = 13.159 ms
+ptxas info    : Compiling entry function '_Z24k_bench_ed448_2t_kar_invPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_ed448_2t_kar_invPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 0 barriers
+ptxas info    : Compile time = 398.148 ms
+ptxas info    : Compiling entry function '_Z24k_bench_ed448_2t_kar_sqrPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_ed448_2t_kar_sqrPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 58 registers, used 0 barriers
+ptxas info    : Compile time = 12.263 ms
+ptxas info    : Compiling entry function '_Z24k_bench_ed448_2t_kar_mulPKN11ed448_field5fe448ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_ed448_2t_kar_mulPKN11ed448_field5fe448ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 67 registers, used 0 barriers
+ptxas info    : Compile time = 13.088 ms
+ptxas info    : Compiling entry function '_Z28k_bench_ed448_1t_solinas_sqrPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z28k_bench_ed448_1t_solinas_sqrPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers
+ptxas info    : Compile time = 11.565 ms
+ptxas info    : Compiling entry function '_Z28k_bench_ed448_1t_solinas_mulPKN11ed448_field5fe448ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z28k_bench_ed448_1t_solinas_mulPKN11ed448_field5fe448ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers
+ptxas info    : Compile time = 18.226 ms
+ptxas info    : Compiling entry function '_Z24k_bench_ed448_1t_kar_invPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_ed448_1t_kar_invPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 112 registers, used 0 barriers
+ptxas info    : Compile time = 460.062 ms
+ptxas info    : Compiling entry function '_Z24k_bench_ed448_1t_kar_sqrPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_ed448_1t_kar_sqrPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 0 barriers
+ptxas info    : Compile time = 11.410 ms
+ptxas info    : Compiling entry function '_Z24k_bench_ed448_1t_kar_mulPKN11ed448_field5fe448ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_ed448_1t_kar_mulPKN11ed448_field5fe448ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 0 barriers
+ptxas info    : Compile time = 14.708 ms
+ptxas info    : Compiling entry function '_Z28k_bench_ed448_1t_mont224_invPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z28k_bench_ed448_1t_mont224_invPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 96 registers, used 0 barriers
+ptxas info    : Compile time = 586.157 ms
+ptxas info    : Compiling entry function '_Z28k_bench_ed448_1t_mont224_sqrPKN11ed448_field5fe448EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z28k_bench_ed448_1t_mont224_sqrPKN11ed448_field5fe448EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 62 registers, used 0 barriers
+ptxas info    : Compile time = 12.255 ms
+ptxas info    : Compiling entry function '_Z28k_bench_ed448_1t_mont224_mulPKN11ed448_field5fe448ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z28k_bench_ed448_1t_mont224_mulPKN11ed448_field5fe448ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers
+ptxas info    : Compile time = 16.985 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_2t_mont128_invPKN10p384_field5fe384EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_2t_mont128_invPKN10p384_field5fe384EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, used 0 barriers
+ptxas info    : Compile time = 544.170 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_2t_mont128_sqrPKN10p384_field5fe384EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_2t_mont128_sqrPKN10p384_field5fe384EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 11.992 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_2t_mont128_mulPKN10p384_field5fe384ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_2t_mont128_mulPKN10p384_field5fe384ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 0 barriers
+ptxas info    : Compile time = 13.289 ms
+ptxas info    : Compiling entry function '_Z24k_bench_p384_1t_cios_invPKN10p384_field5fe384EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_p384_1t_cios_invPKN10p384_field5fe384EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 96 registers, used 0 barriers
+ptxas info    : Compile time = 1407.231 ms
+ptxas info    : Compiling entry function '_Z24k_bench_p384_1t_cios_sqrPKN10p384_field5fe384EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_p384_1t_cios_sqrPKN10p384_field5fe384EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, used 0 barriers
+ptxas info    : Compile time = 22.673 ms
+ptxas info    : Compiling entry function '_Z24k_bench_p384_1t_cios_mulPKN10p384_field5fe384ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z24k_bench_p384_1t_cios_mulPKN10p384_field5fe384ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 23.204 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_1t_solinas_invPKN10p384_field5fe384EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_1t_solinas_invPKN10p384_field5fe384EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 102 registers, used 0 barriers
+ptxas info    : Compile time = 481.742 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_1t_solinas_sqrPKN10p384_field5fe384EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_1t_solinas_sqrPKN10p384_field5fe384EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 10.426 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_1t_solinas_mulPKN10p384_field5fe384ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_1t_solinas_mulPKN10p384_field5fe384ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 13.995 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_1t_mont128_invPKN10p384_field5fe384EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_1t_mont128_invPKN10p384_field5fe384EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 108 registers, used 0 barriers
+ptxas info    : Compile time = 516.166 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_1t_mont128_sqrPKN10p384_field5fe384EPS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_1t_mont128_sqrPKN10p384_field5fe384EPS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 10.863 ms
+ptxas info    : Compiling entry function '_Z27k_bench_p384_1t_mont128_mulPKN10p384_field5fe384ES2_PS0_i' for 'sm_120'
+ptxas info    : Function properties for _Z27k_bench_p384_1t_mont128_mulPKN10p384_field5fe384ES2_PS0_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 14.478 ms
+[4/12] Linking CUDA executable bench_fields_gpu
+[5/12] Building CUDA object CMakeFiles/test_fields_gpu.dir/tests/test_fields_gpu.cu.o
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z17k_test_bls_inv_2tILi5EEvPKN12bls381_field5fe381EPS1_m' for 'sm_120'
+ptxas info    : Function properties for _Z17k_test_bls_inv_2tILi5EEvPKN12bls381_field5fe381EPS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 84.323 ms
+ptxas info    : Compiling entry function '_Z17k_test_bls_inv_2tILi4EEvPKN12bls381_field5fe381EPS1_m' for 'sm_120'
+ptxas info    : Function properties for _Z17k_test_bls_inv_2tILi4EEvPKN12bls381_field5fe381EPS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 81.273 ms
+ptxas info    : Compiling entry function '_Z17k_test_bls_inv_1tILi5EEvPKN12bls381_field5fe381EPS1_m' for 'sm_120'
+ptxas info    : Function properties for _Z17k_test_bls_inv_1tILi5EEvPKN12bls381_field5fe381EPS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 86.531 ms
+ptxas info    : Compiling entry function '_Z17k_test_bls_inv_1tILi4EEvPKN12bls381_field5fe381EPS1_m' for 'sm_120'
+ptxas info    : Function properties for _Z17k_test_bls_inv_1tILi4EEvPKN12bls381_field5fe381EPS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 88.165 ms
+ptxas info    : Compiling entry function '_Z13k_test_bls_2tPKN12bls381_field5fe381ES2_S2_PS0_S3_S3_S3_S3_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z13k_test_bls_2tPKN12bls381_field5fe381ES2_S2_PS0_S3_S3_S3_S3_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 0 barriers
+ptxas info    : Compile time = 70.479 ms
+ptxas info    : Compiling entry function '_Z13k_test_bls_1tPKN12bls381_field5fe381ES2_S2_PS0_S3_S3_S3_S3_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z13k_test_bls_1tPKN12bls381_field5fe381ES2_S2_PS0_S3_S3_S3_S3_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers
+ptxas info    : Compile time = 83.612 ms
+ptxas info    : Compiling entry function '_Z19k_test_ed448_inv_2tPKN11ed448_field5fe448ES2_PS0_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z19k_test_ed448_inv_2tPKN11ed448_field5fe448ES2_PS0_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 77 registers, used 0 barriers
+ptxas info    : Compile time = 1092.155 ms
+ptxas info    : Compiling entry function '_Z19k_test_ed448_inv_1tPKN11ed448_field5fe448ES2_PS0_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z19k_test_ed448_inv_1tPKN11ed448_field5fe448ES2_PS0_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 136 registers, used 0 barriers
+ptxas info    : Compile time = 1336.553 ms
+ptxas info    : Compiling entry function '_Z15k_test_ed448_2tPKN11ed448_field5fe448ES2_PS0_S3_S3_S3_S3_S3_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z15k_test_ed448_2tPKN11ed448_field5fe448ES2_PS0_S3_S3_S3_S3_S3_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 118 registers, used 0 barriers
+ptxas info    : Compile time = 48.809 ms
+ptxas info    : Compiling entry function '_Z15k_test_ed448_1tPKN11ed448_field5fe448ES2_PS0_S3_S3_S3_S3_S3_S3_S3_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z15k_test_ed448_1tPKN11ed448_field5fe448ES2_PS0_S3_S3_S3_S3_S3_S3_S3_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 0 barriers
+ptxas info    : Compile time = 83.551 ms
+ptxas info    : Compiling entry function '_Z18k_test_p384_inv_2tPKN10p384_field5fe384EPS0_m' for 'sm_120'
+ptxas info    : Function properties for _Z18k_test_p384_inv_2tPKN10p384_field5fe384EPS0_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 0 barriers
+ptxas info    : Compile time = 501.659 ms
+ptxas info    : Compiling entry function '_Z18k_test_p384_inv_1tPKN10p384_field5fe384ES2_PS0_S3_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z18k_test_p384_inv_1tPKN10p384_field5fe384ES2_PS0_S3_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 116 registers, used 0 barriers
+ptxas info    : Compile time = 4543.876 ms
+ptxas info    : Compiling entry function '_Z14k_test_p384_2tPKN10p384_field5fe384ES2_PS0_S3_S3_S3_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z14k_test_p384_2tPKN10p384_field5fe384ES2_PS0_S3_S3_S3_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers
+ptxas info    : Compile time = 26.929 ms
+ptxas info    : Compiling entry function '_Z14k_test_p384_1tPKN10p384_field5fe384ES2_PS0_S3_S3_S3_S3_S3_S3_S3_S3_m' for 'sm_120'
+ptxas info    : Function properties for _Z14k_test_p384_1tPKN10p384_field5fe384ES2_PS0_S3_S3_S3_S3_S3_S3_S3_S3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 96 registers, used 0 barriers
+ptxas info    : Compile time = 175.476 ms
+[6/12] Linking CUDA executable test_fields_gpu
+[7/12] Building CUDA object CMakeFiles/kangaroo_384_448.dir/src/kangaroo/kangaroo_384_448.cu.o
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    8 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 587.673 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 156 registers, used 1 barriers
+ptxas info    : Compile time = 578.673 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 178 registers, used 1 barriers
+ptxas info    : Compile time = 558.742 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 115 registers, used 1 barriers
+ptxas info    : Compile time = 844.775 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 145 registers, used 1 barriers
+ptxas info    : Compile time = 821.257 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 145 registers, used 1 barriers
+ptxas info    : Compile time = 721.953 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    64 bytes stack frame, 96 bytes spill stores, 96 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 64 bytes cumulative stack size
+ptxas info    : Compile time = 909.978 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 946.384 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 248 registers, used 1 barriers
+ptxas info    : Compile time = 884.699 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 1165.803 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 1 barriers
+ptxas info    : Compile time = 1160.831 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 178 registers, used 1 barriers
+ptxas info    : Compile time = 1102.634 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 750.799 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 759.662 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 183 registers, used 1 barriers
+ptxas info    : Compile time = 757.831 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 109 registers, used 1 barriers
+ptxas info    : Compile time = 998.890 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 136 registers, used 1 barriers
+ptxas info    : Compile time = 1052.839 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi0ELi2ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 136 registers, used 1 barriers
+ptxas info    : Compile time = 1052.305 ms
+[8/12] Linking CUDA executable kangaroo_384_448
+[9/12] Building CUDA object CMakeFiles/test_walks_gpu.dir/tests/test_walks_gpu.cu.o
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 1784.881 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi8ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi8ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 143 registers, used 1 barriers
+ptxas info    : Compile time = 788.240 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 178 registers, used 1 barriers
+ptxas info    : Compile time = 1583.745 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi8ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi8ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 166 registers, used 1 barriers
+ptxas info    : Compile time = 566.499 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 232 registers, used 1 barriers
+ptxas info    : Compile time = 5451.702 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi8ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi8ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 1132.422 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 232 registers, used 1 barriers
+ptxas info    : Compile time = 5333.505 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi8ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi8ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 237 registers, used 1 barriers
+ptxas info    : Compile time = 746.638 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 198 registers, used 1 barriers
+ptxas info    : Compile time = 4737.974 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi8ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi8ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 957.356 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 203 registers, used 1 barriers
+ptxas info    : Compile time = 4952.828 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi8ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi8ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 172 registers, used 1 barriers
+ptxas info    : Compile time = 786.362 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi4ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi4ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 144 registers, used 1 barriers
+ptxas info    : Compile time = 766.413 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi4ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi4ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 542.840 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 167 registers, used 1 barriers
+ptxas info    : Compile time = 1191.770 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 174 registers, used 1 barriers
+ptxas info    : Compile time = 1075.201 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 228 registers, used 1 barriers
+ptxas info    : Compile time = 1003.295 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 226 registers, used 1 barriers
+ptxas info    : Compile time = 838.242 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 142 registers, used 1 barriers
+ptxas info    : Compile time = 1285.629 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 1006.878 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 166 registers, used 1 barriers
+ptxas info    : Compile time = 2151.705 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 193 registers, used 1 barriers
+ptxas info    : Compile time = 865.090 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi4ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 175 registers, used 1 barriers
+ptxas info    : Compile time = 710.714 ms
+ptxas info    : Compiling entry function '_Z22k_test_p384_2t_solinasPKN10p384_field5fe384ES2_PS0_S3_S3_j' for 'sm_120'
+ptxas info    : Function properties for _Z22k_test_p384_2t_solinasPKN10p384_field5fe384ES2_PS0_S3_S3_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers
+ptxas info    : Compile time = 379.266 ms
+[10/12] Linking CUDA executable test_walks_gpu
+[11/12] Building CUDA object CMakeFiles/bench_walks_gpu.dir/src/kernels/bench_walks_gpu.cu.o
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 1295.970 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 178 registers, used 1 barriers
+ptxas info    : Compile time = 1242.738 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_14Ed448Mont2241TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_14Ed448Mont2241TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 216 registers, used 1 barriers
+ptxas info    : Compile time = 5800.981 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 232 registers, used 1 barriers
+ptxas info    : Compile time = 4187.096 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_14Ed448Mont2241TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_14Ed448Mont2241TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 222 registers, used 1 barriers
+ptxas info    : Compile time = 5688.215 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 232 registers, used 1 barriers
+ptxas info    : Compile time = 4083.211 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Mont1281TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Mont1281TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 212 registers, used 1 barriers
+ptxas info    : Compile time = 4575.207 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 198 registers, used 1 barriers
+ptxas info    : Compile time = 3982.761 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Mont1281TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Mont1281TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 210 registers, used 1 barriers
+ptxas info    : Compile time = 4922.098 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 203 registers, used 1 barriers
+ptxas info    : Compile time = 4219.410 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi2ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi2ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 1 barriers
+ptxas info    : Compile time = 568.424 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 1 barriers
+ptxas info    : Compile time = 560.593 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 1 barriers
+ptxas info    : Compile time = 542.852 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 141 registers, used 1 barriers
+ptxas info    : Compile time = 604.968 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 141 registers, used 1 barriers
+ptxas info    : Compile time = 611.105 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 139 registers, used 1 barriers
+ptxas info    : Compile time = 602.966 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    8 bytes stack frame, 4 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 517.241 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    8 bytes stack frame, 4 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 512.509 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 156 registers, used 1 barriers
+ptxas info    : Compile time = 500.162 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 166 registers, used 1 barriers
+ptxas info    : Compile time = 501.663 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 1 barriers
+ptxas info    : Compile time = 495.608 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi2ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi2ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 930.906 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 895.887 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 923.183 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 162 registers, used 1 barriers
+ptxas info    : Compile time = 900.042 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 930.948 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 924.705 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    64 bytes stack frame, 96 bytes spill stores, 96 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 64 bytes cumulative stack size
+ptxas info    : Compile time = 757.843 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    64 bytes stack frame, 96 bytes spill stores, 96 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 64 bytes cumulative stack size
+ptxas info    : Compile time = 778.220 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 822.752 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 239 registers, used 1 barriers
+ptxas info    : Compile time = 700.813 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 237 registers, used 1 barriers
+ptxas info    : Compile time = 745.367 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi2ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi2ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 879.754 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 109 registers, used 1 barriers
+ptxas info    : Compile time = 814.361 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 109 registers, used 1 barriers
+ptxas info    : Compile time = 804.086 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 130 registers, used 1 barriers
+ptxas info    : Compile time = 849.654 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 130 registers, used 1 barriers
+ptxas info    : Compile time = 880.136 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 797.742 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 637.846 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 626.252 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 602.813 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 175 registers, used 1 barriers
+ptxas info    : Compile time = 604.874 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 654.096 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi1ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi1ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 117 registers, used 1 barriers
+ptxas info    : Compile time = 594.477 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 117 registers, used 1 barriers
+ptxas info    : Compile time = 599.110 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 117 registers, used 1 barriers
+ptxas info    : Compile time = 617.127 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 142 registers, used 1 barriers
+ptxas info    : Compile time = 635.453 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 142 registers, used 1 barriers
+ptxas info    : Compile time = 602.976 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 143 registers, used 1 barriers
+ptxas info    : Compile time = 595.669 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 513.128 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 505.882 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 154 registers, used 1 barriers
+ptxas info    : Compile time = 490.833 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 502.378 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 494.640 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi1ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi1ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 851.303 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 906.704 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 950.843 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 163 registers, used 1 barriers
+ptxas info    : Compile time = 917.879 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 174 registers, used 1 barriers
+ptxas info    : Compile time = 921.971 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 889.816 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    56 bytes stack frame, 92 bytes spill stores, 92 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 56 bytes cumulative stack size
+ptxas info    : Compile time = 754.340 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    56 bytes stack frame, 92 bytes spill stores, 92 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 56 bytes cumulative stack size
+ptxas info    : Compile time = 762.165 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    8 bytes stack frame, 4 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 754.160 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 228 registers, used 1 barriers
+ptxas info    : Compile time = 744.586 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 221 registers, used 1 barriers
+ptxas info    : Compile time = 781.142 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi1ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi1ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 785.988 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 110 registers, used 1 barriers
+ptxas info    : Compile time = 794.788 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 110 registers, used 1 barriers
+ptxas info    : Compile time = 862.279 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 817.848 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 847.586 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 793.107 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 627.067 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 678.753 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 653.997 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 174 registers, used 1 barriers
+ptxas info    : Compile time = 677.535 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 704.873 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi0ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi0ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 115 registers, used 1 barriers
+ptxas info    : Compile time = 648.989 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 115 registers, used 1 barriers
+ptxas info    : Compile time = 668.340 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 115 registers, used 1 barriers
+ptxas info    : Compile time = 668.917 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 147 registers, used 1 barriers
+ptxas info    : Compile time = 632.806 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 147 registers, used 1 barriers
+ptxas info    : Compile time = 620.912 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 144 registers, used 1 barriers
+ptxas info    : Compile time = 645.493 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    16 bytes stack frame, 12 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 16 bytes cumulative stack size
+ptxas info    : Compile time = 555.269 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    16 bytes stack frame, 12 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 16 bytes cumulative stack size
+ptxas info    : Compile time = 526.521 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 155 registers, used 1 barriers
+ptxas info    : Compile time = 484.102 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 529.452 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 536.497 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 125 registers, used 1 barriers
+ptxas info    : Compile time = 985.684 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 124 registers, used 1 barriers
+ptxas info    : Compile time = 1030.632 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 124 registers, used 1 barriers
+ptxas info    : Compile time = 1010.778 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 997.465 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 1036.525 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 162 registers, used 1 barriers
+ptxas info    : Compile time = 991.184 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 988.441 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 930.468 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 871.950 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 838.608 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 175 registers, used 1 barriers
+ptxas info    : Compile time = 919.393 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 174 registers, used 1 barriers
+ptxas info    : Compile time = 859.141 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    120 bytes stack frame, 164 bytes spill stores, 164 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 120 bytes cumulative stack size
+ptxas info    : Compile time = 939.610 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    120 bytes stack frame, 164 bytes spill stores, 164 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 120 bytes cumulative stack size
+ptxas info    : Compile time = 924.412 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    24 bytes stack frame, 24 bytes spill stores, 24 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 24 bytes cumulative stack size
+ptxas info    : Compile time = 888.924 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 233 registers, used 1 barriers
+ptxas info    : Compile time = 883.626 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 229 registers, used 1 barriers
+ptxas info    : Compile time = 883.281 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    56 bytes stack frame, 92 bytes spill stores, 92 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 56 bytes cumulative stack size
+ptxas info    : Compile time = 714.402 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    56 bytes stack frame, 92 bytes spill stores, 92 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 56 bytes cumulative stack size
+ptxas info    : Compile time = 749.016 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 643.037 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 229 registers, used 1 barriers
+ptxas info    : Compile time = 729.616 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 229 registers, used 1 barriers
+ptxas info    : Compile time = 804.110 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 1 barriers
+ptxas info    : Compile time = 967.529 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 116 registers, used 1 barriers
+ptxas info    : Compile time = 999.525 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 117 registers, used 1 barriers
+ptxas info    : Compile time = 943.925 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 146 registers, used 1 barriers
+ptxas info    : Compile time = 987.302 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 146 registers, used 1 barriers
+ptxas info    : Compile time = 934.877 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 142 registers, used 1 barriers
+ptxas info    : Compile time = 949.615 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 794.591 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 110 registers, used 1 barriers
+ptxas info    : Compile time = 830.065 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 110 registers, used 1 barriers
+ptxas info    : Compile time = 806.476 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 139 registers, used 1 barriers
+ptxas info    : Compile time = 793.705 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 847.166 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 874.708 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 1875.762 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 1634.651 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 158 registers, used 1 barriers
+ptxas info    : Compile time = 1734.924 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 171 registers, used 1 barriers
+ptxas info    : Compile time = 1620.408 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 1604.049 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 761.360 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 751.612 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 1 barriers
+ptxas info    : Compile time = 760.708 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 188 registers, used 1 barriers
+ptxas info    : Compile time = 746.365 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 189 registers, used 1 barriers
+ptxas info    : Compile time = 783.996 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 690.321 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 628.425 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 160 registers, used 1 barriers
+ptxas info    : Compile time = 694.809 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 180 registers, used 1 barriers
+ptxas info    : Compile time = 693.532 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 175 registers, used 1 barriers
+ptxas info    : Compile time = 699.013 ms
+[12/12] Linking CUDA executable bench_walks_gpu
+[1/2] Building CUDA object CMakeFiles/bench_walks_gpu.dir/src/kernels/bench_walks_gpu.cu.o
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 1139.604 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_12Bls381Cios1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 178 registers, used 1 barriers
+ptxas info    : Compile time = 1079.786 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_14Ed448Mont2241TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_14Ed448Mont2241TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 216 registers, used 1 barriers
+ptxas info    : Compile time = 4213.494 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 232 registers, used 1 barriers
+ptxas info    : Compile time = 3204.834 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_14Ed448Mont2241TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_14Ed448Mont2241TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 222 registers, used 1 barriers
+ptxas info    : Compile time = 4227.693 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_10Ed448Kar1TENS_8Soa14_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 232 registers, used 1 barriers
+ptxas info    : Compile time = 3008.373 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Mont1281TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Mont1281TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 212 registers, used 1 barriers
+ptxas info    : Compile time = 3490.459 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_2TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 198 registers, used 1 barriers
+ptxas info    : Compile time = 2979.575 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Mont1281TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Mont1281TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 210 registers, used 1 barriers
+ptxas info    : Compile time = 3680.480 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk16k_confirm_cyclesINS_13P384Solinas1TENS_8Soa12_1TEEEvT0_NT_4JumpENS_10WalkParamsEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 203 registers, used 1 barriers
+ptxas info    : Compile time = 3060.945 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi2ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi2ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 1 barriers
+ptxas info    : Compile time = 513.511 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 1 barriers
+ptxas info    : Compile time = 503.064 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 1 barriers
+ptxas info    : Compile time = 515.467 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 141 registers, used 1 barriers
+ptxas info    : Compile time = 493.428 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 141 registers, used 1 barriers
+ptxas info    : Compile time = 504.039 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 139 registers, used 1 barriers
+ptxas info    : Compile time = 501.859 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    8 bytes stack frame, 4 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 439.940 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    8 bytes stack frame, 4 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 435.122 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 156 registers, used 1 barriers
+ptxas info    : Compile time = 427.376 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 166 registers, used 1 barriers
+ptxas info    : Compile time = 451.788 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi2ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 1 barriers
+ptxas info    : Compile time = 431.546 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi2ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi2ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 692.644 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 702.038 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 730.133 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 162 registers, used 1 barriers
+ptxas info    : Compile time = 693.921 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 693.950 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 738.363 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    64 bytes stack frame, 96 bytes spill stores, 96 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 64 bytes cumulative stack size
+ptxas info    : Compile time = 632.108 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    64 bytes stack frame, 96 bytes spill stores, 96 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 64 bytes cumulative stack size
+ptxas info    : Compile time = 636.564 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 716.034 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 239 registers, used 1 barriers
+ptxas info    : Compile time = 573.263 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 237 registers, used 1 barriers
+ptxas info    : Compile time = 590.890 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi2ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi2ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 672.525 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 109 registers, used 1 barriers
+ptxas info    : Compile time = 684.474 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 109 registers, used 1 barriers
+ptxas info    : Compile time = 672.653 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 130 registers, used 1 barriers
+ptxas info    : Compile time = 713.728 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 130 registers, used 1 barriers
+ptxas info    : Compile time = 721.129 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 664.804 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 550.217 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 607.309 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 559.654 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 175 registers, used 1 barriers
+ptxas info    : Compile time = 563.953 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi2ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 590.359 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi1ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi1ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 117 registers, used 1 barriers
+ptxas info    : Compile time = 510.087 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 117 registers, used 1 barriers
+ptxas info    : Compile time = 496.796 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 117 registers, used 1 barriers
+ptxas info    : Compile time = 498.771 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 142 registers, used 1 barriers
+ptxas info    : Compile time = 498.209 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 142 registers, used 1 barriers
+ptxas info    : Compile time = 528.655 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 143 registers, used 1 barriers
+ptxas info    : Compile time = 493.600 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 439.887 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 434.594 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 154 registers, used 1 barriers
+ptxas info    : Compile time = 453.136 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 446.412 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi1ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 425.043 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi1ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi1ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 710.992 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 741.044 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 1 barriers
+ptxas info    : Compile time = 708.642 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 163 registers, used 1 barriers
+ptxas info    : Compile time = 709.364 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 174 registers, used 1 barriers
+ptxas info    : Compile time = 746.657 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 747.139 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    56 bytes stack frame, 92 bytes spill stores, 92 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 56 bytes cumulative stack size
+ptxas info    : Compile time = 615.257 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    56 bytes stack frame, 92 bytes spill stores, 92 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 56 bytes cumulative stack size
+ptxas info    : Compile time = 635.049 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    8 bytes stack frame, 4 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 8 bytes cumulative stack size
+ptxas info    : Compile time = 625.468 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 228 registers, used 1 barriers
+ptxas info    : Compile time = 596.079 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 221 registers, used 1 barriers
+ptxas info    : Compile time = 615.527 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi1ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi1ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 704.499 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 110 registers, used 1 barriers
+ptxas info    : Compile time = 676.069 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 110 registers, used 1 barriers
+ptxas info    : Compile time = 665.196 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 721.383 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 675.981 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 669.331 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 587.878 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 561.988 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 555.979 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 174 registers, used 1 barriers
+ptxas info    : Compile time = 557.099 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi1ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 605.588 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi0ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi0ELi1ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 115 registers, used 1 barriers
+ptxas info    : Compile time = 489.213 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 115 registers, used 1 barriers
+ptxas info    : Compile time = 495.787 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi512ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 115 registers, used 1 barriers
+ptxas info    : Compile time = 495.550 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi384ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 147 registers, used 1 barriers
+ptxas info    : Compile time = 536.614 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 147 registers, used 1 barriers
+ptxas info    : Compile time = 512.174 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_12Bls381Cios2TELi256ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 144 registers, used 1 barriers
+ptxas info    : Compile time = 494.575 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    16 bytes stack frame, 12 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 16 bytes cumulative stack size
+ptxas info    : Compile time = 451.737 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi512ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    16 bytes stack frame, 12 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 16 bytes cumulative stack size
+ptxas info    : Compile time = 473.673 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi384ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 155 registers, used 1 barriers
+ptxas info    : Compile time = 440.425 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi2ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 430.318 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_12Bls381Cios1TELi256ELi4ELi0ELi0ELi1ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 427.074 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 125 registers, used 1 barriers
+ptxas info    : Compile time = 786.043 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 124 registers, used 1 barriers
+ptxas info    : Compile time = 823.782 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 124 registers, used 1 barriers
+ptxas info    : Compile time = 799.535 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 836.394 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 764.910 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_14Ed448Mont2242TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 162 registers, used 1 barriers
+ptxas info    : Compile time = 754.199 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 756.514 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 708.733 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 127 registers, used 1 barriers
+ptxas info    : Compile time = 721.368 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 741.790 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 175 registers, used 1 barriers
+ptxas info    : Compile time = 723.396 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_10Ed448Kar2TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 174 registers, used 1 barriers
+ptxas info    : Compile time = 758.178 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    120 bytes stack frame, 164 bytes spill stores, 164 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 120 bytes cumulative stack size
+ptxas info    : Compile time = 811.020 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    120 bytes stack frame, 164 bytes spill stores, 164 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 120 bytes cumulative stack size
+ptxas info    : Compile time = 774.349 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    24 bytes stack frame, 24 bytes spill stores, 24 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 24 bytes cumulative stack size
+ptxas info    : Compile time = 838.326 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 233 registers, used 1 barriers
+ptxas info    : Compile time = 753.086 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_14Ed448Mont2241TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 229 registers, used 1 barriers
+ptxas info    : Compile time = 787.589 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    56 bytes stack frame, 92 bytes spill stores, 92 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 56 bytes cumulative stack size
+ptxas info    : Compile time = 706.815 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    56 bytes stack frame, 92 bytes spill stores, 92 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 56 bytes cumulative stack size
+ptxas info    : Compile time = 638.792 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 165 registers, used 1 barriers
+ptxas info    : Compile time = 565.436 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 229 registers, used 1 barriers
+ptxas info    : Compile time = 631.583 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10Ed448Kar1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 229 registers, used 1 barriers
+ptxas info    : Compile time = 627.822 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 1 barriers
+ptxas info    : Compile time = 764.589 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 116 registers, used 1 barriers
+ptxas info    : Compile time = 819.489 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 117 registers, used 1 barriers
+ptxas info    : Compile time = 771.379 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 146 registers, used 1 barriers
+ptxas info    : Compile time = 773.738 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 146 registers, used 1 barriers
+ptxas info    : Compile time = 821.091 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Mont1282TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 142 registers, used 1 barriers
+ptxas info    : Compile time = 772.073 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi0ELi0ELi2EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers
+ptxas info    : Compile time = 675.152 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 110 registers, used 1 barriers
+ptxas info    : Compile time = 712.841 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 110 registers, used 1 barriers
+ptxas info    : Compile time = 656.491 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 139 registers, used 1 barriers
+ptxas info    : Compile time = 667.576 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 696.455 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_2t_p5INS_13P384Solinas2TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 137 registers, used 1 barriers
+ptxas info    : Compile time = 666.291 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 1372.177 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 1331.584 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 158 registers, used 1 barriers
+ptxas info    : Compile time = 1387.702 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 171 registers, used 1 barriers
+ptxas info    : Compile time = 1416.836 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_10P384Cios1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers
+ptxas info    : Compile time = 1416.770 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 685.712 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 635.920 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 164 registers, used 1 barriers
+ptxas info    : Compile time = 625.557 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 188 registers, used 1 barriers
+ptxas info    : Compile time = 667.269 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Mont1281TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 189 registers, used 1 barriers
+ptxas info    : Compile time = 651.563 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 555.957 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi512ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers
+ptxas info    : Compile time = 558.740 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi384ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 160 registers, used 1 barriers
+ptxas info    : Compile time = 609.030 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi2ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 180 registers, used 1 barriers
+ptxas info    : Compile time = 561.102 ms
+ptxas info    : Compiling entry function '_ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE' for 'sm_120'
+ptxas info    : Function properties for _ZN9p384_walk12k_walk_1t_p4INS_13P384Solinas1TELi256ELi4ELi0ELi0ELi0ELi1EEEvNT_3SoaENS2_4JumpENS_10WalkParamsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 175 registers, used 1 barriers
+ptxas info    : Compile time = 582.522 ms
+[2/2] Linking CUDA executable bench_walks_gpu

@@ -1,0 +1,1022 @@
+{
+  "schema_version": "phase2_buran_p384_1to1_v1",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "compute_capability": "sm_120",
+    "multiprocessors": 82,
+    "cuda_runtime_version": 13010,
+    "cuda_driver_version": 13040
+  },
+  "aburan28_p384_w16": {
+    "upstream_repo": "https://github.com/aburan28/rho-blackwell",
+    "pinned_commit": "8b524a0315711793bfc690611a99e069f11a6a4a",
+    "arch": "sm_120",
+    "gpu_header": "GPU NVIDIA GeForce RTX 5090 Laptop GPU cc 12.0 SMs=82 regs/SM=65536 NIST_PTX=1",
+    "cli": "./nist/bench 256 rho 16 384",
+    "p384": {
+      "walks": 5373952,
+      "threads_per_block": 256,
+      "blocks": 1312,
+      "W": 16,
+      "iters": 384,
+      "total_steps": 2063597568,
+      "k_rho_duration_s": 82.544,
+      "gsteps_per_s": 0.025,
+      "dps": 144,
+      "dp_bits": 24,
+      "ptxas": {
+        "mangled_symbol": "_Z5k_rhoI7EcCurveI9NistFieldI7P384ModE7AMinus3IS3_EELi16EEv7rho_ctxIT_Ei",
+        "regs_per_thread": 255,
+        "stack_frame_bytes": 2592,
+        "spill_store_bytes": 36,
+        "spill_load_bytes": 44,
+        "static_smem_bytes": 0
+      },
+      "nvml_window": {
+        "slice_rule": "[max(t_p256_done+1, t_p384_done-0.85*k_rho_s), t_p384_done-0.5]",
+        "samples": 66,
+        "mean_power_w": 33.03,
+        "median_power_w": 33.02,
+        "mean_temp_c": 65.1,
+        "mean_sm_clock_mhz": 315.6,
+        "efficiency_msteps_per_w": 0.7569,
+        "series": [
+          {
+            "t_rel_s": 0.49,
+            "power_w": 33.11,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 1.55,
+            "power_w": 33.03,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 2.61,
+            "power_w": 32.97,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 3.67,
+            "power_w": 33.05,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 4.74,
+            "power_w": 33.2,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 292.0
+          },
+          {
+            "t_rel_s": 5.81,
+            "power_w": 33.24,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 292.0
+          },
+          {
+            "t_rel_s": 6.87,
+            "power_w": 33.08,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 7.93,
+            "power_w": 33.04,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 8.99,
+            "power_w": 33.02,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 10.05,
+            "power_w": 32.89,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 292.0
+          },
+          {
+            "t_rel_s": 11.11,
+            "power_w": 32.75,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 12.16,
+            "power_w": 32.89,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 13.22,
+            "power_w": 32.93,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 14.28,
+            "power_w": 33.04,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 15.34,
+            "power_w": 32.95,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 16.4,
+            "power_w": 33.09,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 17.46,
+            "power_w": 33.07,
+            "temp_c": 66.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 18.52,
+            "power_w": 33.15,
+            "temp_c": 66.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 19.58,
+            "power_w": 33.1,
+            "temp_c": 66.0,
+            "sm_clock_mhz": 292.0
+          },
+          {
+            "t_rel_s": 20.64,
+            "power_w": 33.0,
+            "temp_c": 66.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 21.69,
+            "power_w": 33.01,
+            "temp_c": 66.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 22.76,
+            "power_w": 33.04,
+            "temp_c": 66.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 23.82,
+            "power_w": 32.93,
+            "temp_c": 66.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 24.88,
+            "power_w": 32.81,
+            "temp_c": 66.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 25.94,
+            "power_w": 32.84,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 27.0,
+            "power_w": 32.97,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 28.05,
+            "power_w": 32.76,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 29.11,
+            "power_w": 32.83,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 322.0
+          },
+          {
+            "t_rel_s": 30.17,
+            "power_w": 32.88,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 31.23,
+            "power_w": 32.85,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 337.0
+          },
+          {
+            "t_rel_s": 32.28,
+            "power_w": 33.01,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 330.0
+          },
+          {
+            "t_rel_s": 33.34,
+            "power_w": 32.96,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 34.4,
+            "power_w": 33.1,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 35.46,
+            "power_w": 33.16,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 36.52,
+            "power_w": 33.3,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 37.58,
+            "power_w": 33.22,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 38.66,
+            "power_w": 33.02,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 39.71,
+            "power_w": 33.14,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 277.0
+          },
+          {
+            "t_rel_s": 40.77,
+            "power_w": 33.26,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 285.0
+          },
+          {
+            "t_rel_s": 41.82,
+            "power_w": 33.02,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 285.0
+          },
+          {
+            "t_rel_s": 42.88,
+            "power_w": 33.16,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 43.94,
+            "power_w": 33.09,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 45.0,
+            "power_w": 33.04,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 46.06,
+            "power_w": 33.07,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 47.11,
+            "power_w": 33.0,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 48.17,
+            "power_w": 33.04,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 49.23,
+            "power_w": 32.76,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 330.0
+          },
+          {
+            "t_rel_s": 50.29,
+            "power_w": 32.97,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 51.35,
+            "power_w": 32.64,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 52.4,
+            "power_w": 32.63,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 53.46,
+            "power_w": 32.84,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 54.51,
+            "power_w": 33.79,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 55.6,
+            "power_w": 33.05,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 56.66,
+            "power_w": 33.05,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 322.0
+          },
+          {
+            "t_rel_s": 57.72,
+            "power_w": 33.01,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 58.77,
+            "power_w": 32.83,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 59.83,
+            "power_w": 33.02,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 300.0
+          },
+          {
+            "t_rel_s": 60.89,
+            "power_w": 33.0,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 292.0
+          },
+          {
+            "t_rel_s": 61.95,
+            "power_w": 33.14,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 63.01,
+            "power_w": 32.86,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 64.07,
+            "power_w": 32.97,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 65.14,
+            "power_w": 33.1,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 66.19,
+            "power_w": 33.07,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 315.0
+          },
+          {
+            "t_rel_s": 67.25,
+            "power_w": 33.04,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 307.0
+          },
+          {
+            "t_rel_s": 68.31,
+            "power_w": 32.85,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 405.0
+          },
+          {
+            "t_rel_s": 69.37,
+            "power_w": 34.32,
+            "temp_c": 65.0,
+            "sm_clock_mhz": 765.0
+          }
+        ]
+      }
+    },
+    "p256_incidental_gsteps_per_s": 0.08
+  },
+  "ours_p384_1t_solinas_prod": {
+    "schema_version": "phase2_p384_prod_v1",
+    "engine": "p384_1t_solinas",
+    "geometry": "b512_k2_c1_m8",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "compute_capability": "sm_120",
+      "multiprocessors": 82,
+      "cuda_runtime_version": 13010,
+      "cuda_driver_version": 13040
+    },
+    "regs_per_thread": 128,
+    "local_bytes": 0,
+    "dynamic_smem_bytes": 43008,
+    "active_warps_per_sm": 16,
+    "n_walkers": 335872,
+    "l2_state_mib": 47.41,
+    "total_steps": 14848,
+    "total_ops": 4987027456,
+    "elapsed_s": 37.1947,
+    "gits": 0.134079,
+    "mean_power_w": 32.71,
+    "mean_sm_clock_mhz": 313.8,
+    "mean_temp_c": 65.0,
+    "efficiency_mits_per_w": 4.0993,
+    "dp_emitted": 1210,
+    "dp_overflow": 0,
+    "inline_memcmp_passed": 64,
+    "inline_memcmp_checked": 64,
+    "nvml_1hz_series": [
+      {
+        "t_s": 0.0,
+        "power_w": 31.7,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 300.0
+      },
+      {
+        "t_s": 1.0,
+        "power_w": 32.2,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 247.0
+      },
+      {
+        "t_s": 2.01,
+        "power_w": 32.23,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 277.0
+      },
+      {
+        "t_s": 3.01,
+        "power_w": 32.13,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 255.0
+      },
+      {
+        "t_s": 4.01,
+        "power_w": 32.02,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 300.0
+      },
+      {
+        "t_s": 5.01,
+        "power_w": 32.81,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 307.0
+      },
+      {
+        "t_s": 6.01,
+        "power_w": 32.0,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 270.0
+      },
+      {
+        "t_s": 7.01,
+        "power_w": 32.38,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 322.0
+      },
+      {
+        "t_s": 8.01,
+        "power_w": 32.38,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 307.0
+      },
+      {
+        "t_s": 9.02,
+        "power_w": 32.82,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 330.0
+      },
+      {
+        "t_s": 10.02,
+        "power_w": 32.5,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 322.0
+      },
+      {
+        "t_s": 11.02,
+        "power_w": 32.28,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 315.0
+      },
+      {
+        "t_s": 12.02,
+        "power_w": 32.54,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 307.0
+      },
+      {
+        "t_s": 13.02,
+        "power_w": 32.99,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 307.0
+      },
+      {
+        "t_s": 14.03,
+        "power_w": 32.61,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 322.0
+      },
+      {
+        "t_s": 15.03,
+        "power_w": 33.06,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 307.0
+      },
+      {
+        "t_s": 16.03,
+        "power_w": 32.99,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 337.0
+      },
+      {
+        "t_s": 17.04,
+        "power_w": 33.16,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 337.0
+      },
+      {
+        "t_s": 18.05,
+        "power_w": 32.01,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 315.0
+      },
+      {
+        "t_s": 19.05,
+        "power_w": 32.38,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 300.0
+      },
+      {
+        "t_s": 20.05,
+        "power_w": 33.01,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 315.0
+      },
+      {
+        "t_s": 21.06,
+        "power_w": 32.93,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 292.0
+      },
+      {
+        "t_s": 22.06,
+        "power_w": 33.02,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 322.0
+      },
+      {
+        "t_s": 23.06,
+        "power_w": 32.82,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 307.0
+      },
+      {
+        "t_s": 24.06,
+        "power_w": 32.77,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 322.0
+      },
+      {
+        "t_s": 25.06,
+        "power_w": 33.05,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 292.0
+      },
+      {
+        "t_s": 26.07,
+        "power_w": 32.71,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 300.0
+      },
+      {
+        "t_s": 27.07,
+        "power_w": 33.16,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 337.0
+      },
+      {
+        "t_s": 28.07,
+        "power_w": 33.01,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 300.0
+      },
+      {
+        "t_s": 29.07,
+        "power_w": 33.06,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 330.0
+      },
+      {
+        "t_s": 30.07,
+        "power_w": 33.51,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 330.0
+      },
+      {
+        "t_s": 31.08,
+        "power_w": 34.11,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 405.0
+      },
+      {
+        "t_s": 32.08,
+        "power_w": 33.18,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 285.0
+      },
+      {
+        "t_s": 33.08,
+        "power_w": 32.95,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 315.0
+      },
+      {
+        "t_s": 34.08,
+        "power_w": 32.99,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 315.0
+      },
+      {
+        "t_s": 35.08,
+        "power_w": 33.01,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 300.0
+      },
+      {
+        "t_s": 36.09,
+        "power_w": 43.57,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 375.0
+      },
+      {
+        "t_s": 37.09,
+        "power_w": 32.87,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 300.0
+      },
+      {
+        "t_s": 38.09,
+        "power_w": 20.74,
+        "temp_c": 64.0,
+        "sm_clock_mhz": 412.0
+      }
+    ]
+  },
+  "ours_p384_2t_solinas_prod": {
+    "schema_version": "phase2_p384_prod_v1",
+    "engine": "p384_2t_solinas",
+    "geometry": "b512_k2_c1_m12",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "compute_capability": "sm_120",
+      "multiprocessors": 82,
+      "cuda_runtime_version": 13010,
+      "cuda_driver_version": 13040
+    },
+    "regs_per_thread": 110,
+    "local_bytes": 0,
+    "dynamic_smem_bytes": 21504,
+    "active_warps_per_sm": 16,
+    "n_walkers": 251904,
+    "l2_state_mib": 35.55,
+    "total_steps": 17920,
+    "total_ops": 4514119680,
+    "elapsed_s": 43.5094,
+    "gits": 0.103751,
+    "mean_power_w": 32.77,
+    "mean_sm_clock_mhz": 427.2,
+    "mean_temp_c": 65.1,
+    "efficiency_mits_per_w": 3.1661,
+    "dp_emitted": 1097,
+    "dp_overflow": 0,
+    "inline_memcmp_passed": 64,
+    "inline_memcmp_checked": 64,
+    "nvml_1hz_series": [
+      {
+        "t_s": 0.0,
+        "power_w": 32.67,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 397.0
+      },
+      {
+        "t_s": 1.0,
+        "power_w": 37.03,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 375.0
+      },
+      {
+        "t_s": 2.0,
+        "power_w": 31.9,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 352.0
+      },
+      {
+        "t_s": 3.01,
+        "power_w": 35.33,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 345.0
+      },
+      {
+        "t_s": 4.01,
+        "power_w": 32.29,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 457.0
+      },
+      {
+        "t_s": 5.01,
+        "power_w": 32.12,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 337.0
+      },
+      {
+        "t_s": 6.01,
+        "power_w": 32.37,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 345.0
+      },
+      {
+        "t_s": 7.01,
+        "power_w": 32.97,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 352.0
+      },
+      {
+        "t_s": 8.01,
+        "power_w": 32.8,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 360.0
+      },
+      {
+        "t_s": 9.01,
+        "power_w": 32.32,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 547.0
+      },
+      {
+        "t_s": 10.02,
+        "power_w": 33.03,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 390.0
+      },
+      {
+        "t_s": 11.02,
+        "power_w": 32.67,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 382.0
+      },
+      {
+        "t_s": 12.02,
+        "power_w": 32.54,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 390.0
+      },
+      {
+        "t_s": 13.02,
+        "power_w": 32.71,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 390.0
+      },
+      {
+        "t_s": 14.02,
+        "power_w": 32.43,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 525.0
+      },
+      {
+        "t_s": 15.02,
+        "power_w": 36.38,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 442.0
+      },
+      {
+        "t_s": 16.03,
+        "power_w": 33.13,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 17.03,
+        "power_w": 32.97,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 427.0
+      },
+      {
+        "t_s": 18.03,
+        "power_w": 32.95,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 19.03,
+        "power_w": 32.79,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 525.0
+      },
+      {
+        "t_s": 20.03,
+        "power_w": 33.76,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 480.0
+      },
+      {
+        "t_s": 21.04,
+        "power_w": 33.65,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 412.0
+      },
+      {
+        "t_s": 22.04,
+        "power_w": 32.84,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 23.04,
+        "power_w": 32.79,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 412.0
+      },
+      {
+        "t_s": 24.04,
+        "power_w": 32.67,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 397.0
+      },
+      {
+        "t_s": 25.05,
+        "power_w": 32.44,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 532.0
+      },
+      {
+        "t_s": 26.05,
+        "power_w": 33.4,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 405.0
+      },
+      {
+        "t_s": 27.05,
+        "power_w": 32.76,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 412.0
+      },
+      {
+        "t_s": 28.06,
+        "power_w": 32.82,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 412.0
+      },
+      {
+        "t_s": 29.06,
+        "power_w": 32.71,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 30.06,
+        "power_w": 34.55,
+        "temp_c": 66.0,
+        "sm_clock_mhz": 592.0
+      },
+      {
+        "t_s": 31.06,
+        "power_w": 33.34,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 427.0
+      },
+      {
+        "t_s": 32.06,
+        "power_w": 33.06,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 33.06,
+        "power_w": 32.88,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 34.06,
+        "power_w": 32.89,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 35.07,
+        "power_w": 30.07,
+        "temp_c": 66.0,
+        "sm_clock_mhz": 697.0
+      },
+      {
+        "t_s": 36.07,
+        "power_w": 32.99,
+        "temp_c": 66.0,
+        "sm_clock_mhz": 442.0
+      },
+      {
+        "t_s": 37.07,
+        "power_w": 33.54,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 427.0
+      },
+      {
+        "t_s": 38.07,
+        "power_w": 33.73,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 39.07,
+        "power_w": 33.69,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 412.0
+      },
+      {
+        "t_s": 40.07,
+        "power_w": 32.98,
+        "temp_c": 66.0,
+        "sm_clock_mhz": 555.0
+      },
+      {
+        "t_s": 41.08,
+        "power_w": 29.4,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 427.0
+      },
+      {
+        "t_s": 42.08,
+        "power_w": 32.77,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 420.0
+      },
+      {
+        "t_s": 43.08,
+        "power_w": 32.85,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 412.0
+      },
+      {
+        "t_s": 44.09,
+        "power_w": 22.64,
+        "temp_c": 65.0,
+        "sm_clock_mhz": 255.0
+      }
+    ]
+  },
+  "comparison": {
+    "ours_1t_vs_aburan28_w16_speedup": 5.3632,
+    "ours_1t_vs_aburan28_w16_eff_ratio": 5.4159,
+    "ours_2t_vs_aburan28_w16_speedup": 4.15,
+    "ours_2t_vs_aburan28_w16_eff_ratio": 4.183,
+    "gate2_target_2_5x_met": true,
+    "paper_reference_aburan28_600w_rtxpro6000_w16_gsteps": 0.438,
+    "paper_reference_aburan28_600w_rtxpro6000_w32_gsteps": 0.548
+  }
+}

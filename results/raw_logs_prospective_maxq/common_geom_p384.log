@@ -1,0 +1,19 @@
+GPU: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition (sm_120, 188 SMs, L2=128.0 MiB, 95.01 GiB) | CUDA rt=13000 drv=13030 | NVML=ACTIVE
+Running 30s thermal warm-up burn-in...
+
+=== Balanced 2x6=12 Group: NIST P-384 Full Walk (Stage A) (5 variants) ===
+  p384_1t_solinas            (b384_k4_c1_m16 ) | med= 2.0149 G it/s (IQR=0.0314, CV=1.56%) | regs=160 spill=  0B | P=299.9W clk=1864MHz eff=  6.72 M/s/W | ovf=0
+  p384_1t_mont128            (b384_k4_c1_m16 ) | med= 1.8680 G it/s (IQR=0.0277, CV=1.21%) | regs=164 spill=  0B | P=300.0W clk=1781MHz eff=  6.23 M/s/W | ovf=0
+  p384_1t_cios               (b384_k4_c1_m16 ) | med= 1.1255 G it/s (IQR=0.0104, CV=1.16%) | regs=158 spill=  0B | P=300.0W clk=1812MHz eff=  3.75 M/s/W | ovf=0
+  p384_2t_solinas            (b512_k2_c1_m16 ) | med= 1.4699 G it/s (IQR=0.0319, CV=1.55%) | regs=110 spill=  0B | P=299.9W clk=2020MHz eff=  4.90 M/s/W | ovf=0
+  p384_2t_mont128            (b512_k2_c1_m16 ) | med= 1.3644 G it/s (IQR=0.0282, CV=1.45%) | regs=116 spill=  0B | P=299.9W clk=2039MHz eff=  4.55 M/s/W | ovf=0
+
+=== Paired 2x6=12 Comparisons (Sign Test + Exact Wilcoxon + 99% Bootstrap CI) ===
+  p384_1t_solinas_vs_1t_mont128      : med   +7.86% (99% CI [ +7.14%,  +8.73%]) | S=12/12 (p=0.000488) | W+= 78.0 (p=0.000488)
+  p384_1t_solinas_vs_1t_cios         : med  +79.03% (99% CI [+78.54%, +80.55%]) | S=12/12 (p=0.000488) | W+= 78.0 (p=0.000488)
+  p384_1t_mont128_vs_1t_cios         : med  +65.98% (99% CI [+65.75%, +66.90%]) | S=12/12 (p=0.000488) | W+= 78.0 (p=0.000488)
+  p384_2t_solinas_vs_1t_solinas      : med  -27.05% (99% CI [-27.34%, -26.53%]) | S= 0/12 (p=0.000488) | W+=  0.0 (p=0.000488)
+  p384_2t_mont128_vs_1t_mont128      : med  -26.96% (99% CI [-27.38%, -26.85%]) | S= 0/12 (p=0.000488) | W+=  0.0 (p=0.000488)
+  p384_2t_solinas_vs_2t_mont128      : med   +7.74% (99% CI [ +7.80%,  +8.47%]) | S=12/12 (p=0.000488) | W+= 78.0 (p=0.000488)
+
+Saved showdown JSON to: /var/tmp/p384_prospective_out/phase3_common_geom_p384_maxq.json

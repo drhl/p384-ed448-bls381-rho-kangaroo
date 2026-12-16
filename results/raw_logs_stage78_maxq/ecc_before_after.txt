@@ -1,0 +1,9 @@
+=== ECC BEFORE STAGE 7/8 RERUN ===
+index, name, driver_version, pstate, utilization.gpu [%], temperature.gpu, ecc.mode.current, ecc.errors.uncorrected.volatile.total, ecc.errors.corrected.volatile.total, ecc.errors.uncorrected.aggregate.total
+0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, P8, 0 %, 43, Enabled, 0, 0, 0
+1, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, P8, 0 %, 44, Enabled, 0, 0, 0
+
+=== ECC AFTER STAGE 7/8 RERUN (IDLE CHECK) ===
+index, name, driver_version, pstate, utilization.gpu [%], temperature.gpu, ecc.mode.current, ecc.errors.uncorrected.volatile.total, ecc.errors.corrected.volatile.total, ecc.errors.uncorrected.aggregate.total
+0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, P8, 0 %, 56, Enabled, 0, 0, 0
+1, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 610.43.02, P8, 0 %, 35, Enabled, 0, 0, 0
