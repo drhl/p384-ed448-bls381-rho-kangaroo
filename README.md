@@ -2,6 +2,8 @@
 
 **Breaking the 384/448-Bit Register Wall on NVIDIA Blackwell (`sm_120`)**
 
+> **Interactive Attack Explainer & Live 384/448-Bit Verifier (GitHub Pages):** [https://drhl.github.io/p384-ed448-bls381-rho-kangaroo/](https://drhl.github.io/p384-ed448-bls381-rho-kangaroo/) (`docs/index.html` — bilingual EN/PL, dark/light theme, live `BigInt` Theorems 1–2 / GLV / real-curve Pollard Kangaroo solver, Proposition 1 4-cycle simulator, Nsight Compute Roofline & calibrated security calculator).
+
 Standalone research and artifact repository for L2-resident (`1T-P4`) and sub-warp cooperative (`P5-2T`) Pollard $\rho$ / Kangaroo ECDLP engines on high-security prime-field curves (**NIST P-384**, **Ed448 Goldilocks**, and **BLS12-381 $\mathbb{G}_1$**) targeting NVIDIA Blackwell (`sm_120`, GB202) alongside Ampere (`sm_86`) and Ada (`sm_89`).
 
 ## Target Curves & Final Dual-Blackwell Status (**Release `v1.0-tifs` / Submission-Ready — Gate 0.1–4 GO**)
